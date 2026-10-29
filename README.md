@@ -1,0 +1,56 @@
+# Flitzer-Cup 🏎️
+
+Ein 3D-Rennspiel für den Browser – mit 37 Strecken vom Holztisch bis zur Monster-Truck-Show.
+Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
+
+**Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
+
+## Steuerung
+
+- **Computer:** Pfeiltasten ← → (oder A/D) zum Lenken, ↓ (oder S/Leertaste) zum Bremsen – Gas gibt das Auto von selbst
+- **Tablet/Handy:** die Tasten unten links und rechts auf dem Bildschirm
+
+## Spielarten
+
+- **Rennen** gegen 3 bis 9 Computer-Gegner
+- **Freies Fahren** allein, mit Rundenzeiten
+- Auf der **Autoscooter-Kirmes**: Punktejagd (3 Minuten) oder endlos rammen
+
+## Die Strecken
+
+| Nr. | Strecke | Nr. | Strecke |
+|---|---|---|---|
+| 1 | Holztisch | 20 | Lissabon |
+| 2 | Frühstückstisch | 21 | Wertheim |
+| 3 | Schreibtisch | 22 | Weltreise |
+| 4 | Billardtisch | 23 | Vulkan-Expedition |
+| 5 | Sandkasten | 24 | Weltraum-Reise |
+| 6 | Werkbank | 25 | Jurassic Park |
+| 7 | Spielteppich | 26 | Nordpol-Express |
+| 8 | Tiefkühltruhe | 27 | Zoo-Safari |
+| 9 | Venedig | 28 | Wasserpark |
+| 10 | Piratenbucht | 29 | Freizeitpark |
+| 11 | Grand Prix | 30 | Schulweg |
+| 12 | Luftrennen | 31 | Titanic 1912 |
+| 13 | Bausteinstadt | 32 | Tsunami |
+| 14 | Weltraum | 33 | Mittelalter |
+| 15 | Berlin | 34 | Neon-Stadt 2099 |
+| 16 | Forschungslabor | 35 | Titanic gegen Tsunami |
+| 17 | Tiefsee | 36 | Autoscooter-Kirmes |
+| 18 | London | 37 | Monster-Truck-Show |
+| 19 | Amphibien-Küste | | |
+
+Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
+
+## Technik
+
+- Eine einzige Datei: `index.html` (HTML, CSS und JavaScript)
+- 3D-Grafik mit [three.js](https://threejs.org/) r128 (wird von cdnjs geladen)
+- Musik und Geräusche werden live im Browser erzeugt (Web Audio), alle Melodien sind eigene Kompositionen
+- Der Spielstand (freigeschaltete Strecken, Bestzeiten) wird im Browser gespeichert
+
+## Online stellen mit GitHub Pages
+
+1. Im Repository auf **Settings → Pages** gehen.
+2. Bei **Source** „Deploy from a branch“ wählen, Branch **main**, Ordner **/ (root)**, dann **Save**.
+3. Nach ein bis zwei Minuten ist das Spiel unter `https://<dein-name>.github.io/flitzer-cup/` spielbar.
