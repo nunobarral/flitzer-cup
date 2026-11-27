@@ -1,6 +1,6 @@
 # Flitzer-Cup 🏎️
 
-Ein 3D-Rennspiel für den Browser – mit 37 Strecken vom Holztisch bis zur Monster-Truck-Show.
+Ein 3D-Rennspiel für den Browser – mit 39 Strecken vom Holztisch bis zum Supercar-Küstenrennen.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -38,7 +38,8 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | 16 | Forschungslabor | 35 | Titanic gegen Tsunami |
 | 17 | Tiefsee | 36 | Autoscooter-Kirmes |
 | 18 | London | 37 | Monster-Truck-Show |
-| 19 | Amphibien-Küste | | |
+| 19 | Amphibien-Küste | 38 | Wolkenkratzer-Flug (Hubschrauber) |
+| | | 39 | Supercar-Küstenrennen (Sportwagen, Truck-Sprung, Brücken) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
