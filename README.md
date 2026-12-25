@@ -47,6 +47,7 @@ Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in e
 
 - Eine einzige Datei: `index.html` (HTML, CSS und JavaScript)
 - 3D-Grafik mit [three.js](https://threejs.org/) r128 (wird von cdnjs geladen)
+- Grafik: Schatten, lineares Licht mit Filmkurve, Himmel mit Wolken, Spiegelungen, Leuchteffekt und Umgebungsschatten; einstellbar (Auto, Hoch, Mittel, Einfach) unter Einstellungen → Grafik
 - Musik und Geräusche werden live im Browser erzeugt (Web Audio), alle Melodien sind eigene Kompositionen
 - Der Spielstand (freigeschaltete Strecken, Bestzeiten) wird im Browser gespeichert
 
