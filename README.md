@@ -1,6 +1,6 @@
 # Flitzer-Cup 🏎️
 
-Ein 3D-Rennspiel für den Browser – mit 39 Strecken vom Holztisch bis zum Supercar-Küstenrennen.
+Ein 3D-Rennspiel für den Browser – mit 40 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -15,6 +15,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 - **Rennen** gegen 3 bis 9 Computer-Gegner
 - **Freies Fahren** allein, mit Rundenzeiten
 - Auf der **Autoscooter-Kirmes**: Punktejagd (3 Minuten) oder endlos rammen
+- In **Die große Flucht**: als Dieb vor der Polizei fliehen – „Flucht“ (das Versteck erreichen, 3 Versuche) oder „Endlos“ (so weit wie möglich)
 
 ## Die Strecken
 
@@ -40,6 +41,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | 18 | London | 37 | Monster-Truck-Show |
 | 19 | Amphibien-Küste | 38 | Wolkenkratzer-Flug (Hubschrauber) |
 | | | 39 | Supercar-Küstenrennen (Sportwagen, Truck-Sprung, Brücken) |
+| | | 40 | Die große Flucht (Polizei-Verfolgung, Yacht, Glasaufzug, Hubschrauber) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
