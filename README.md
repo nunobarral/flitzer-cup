@@ -15,7 +15,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 - **Rennen** gegen 3 bis 9 Computer-Gegner
 - **Freies Fahren** allein, mit Rundenzeiten
 - Auf der **Autoscooter-Kirmes**: Punktejagd (3 Minuten) oder endlos rammen
-- In **Die große Flucht**: als Dieb vor der Polizei fliehen – „Flucht“ (das Versteck erreichen, 3 Versuche), „Endlos“ (so weit wie möglich) oder „Freie Stadt“ (ohne feste Route überall hinfahren, mit Yacht, Aufzügen und Hubschrauber 40 Beutesäcke sammeln – mit oder ohne Polizei)
+- In **Die große Flucht**: als Dieb vor der Polizei fliehen – „Flucht“ (das Versteck erreichen, 3 Versuche), „Endlos“ (so weit wie möglich) oder „Freie Stadt“ (ohne feste Route überall hinfahren, mit Yacht, Aufzügen und Hubschrauber 40 Beutesäcke sammeln – mit oder ohne Polizei; wer dreimal geschnappt wird, ist verhaftet). Die Stadt hat Läden, Ampeln, Fußgänger, Verkehr und Wahrzeichen wie Riesenrad, Fernsehturm, Stadion, Kirche, Tankstelle und Brunnenplatz.
 
 ## Die Strecken
 
