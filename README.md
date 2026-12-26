@@ -16,6 +16,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 - **Freies Fahren** allein, mit Rundenzeiten
 - Auf der **Autoscooter-Kirmes**: Punktejagd (3 Minuten) oder endlos rammen
 - In **Die große Flucht**: als Dieb vor der Polizei fliehen – „Flucht“ (das Versteck erreichen, 3 Versuche), „Endlos“ (so weit wie möglich) oder „Freie Stadt“ (ohne feste Route überall hinfahren, mit Yacht, Aufzügen und Hubschrauber 40 Beutesäcke sammeln – mit oder ohne Polizei; wer dreimal geschnappt wird, ist verhaftet). Die Stadt hat Läden, Ampeln, Fußgänger, Verkehr und Wahrzeichen wie Riesenrad, Fernsehturm, Stadion, Kirche, Tankstelle und Brunnenplatz.
+- In der Freien Stadt gibt es außerdem Geld: Banküberfall (+5.000 €, löst Alarm aus), eine Garage (umlackieren, reparieren, tunen), Paket-Aufträge auf Zeit, Stunt-Rampen, Turbo-Felder und Herzen für neue Versuche.
 
 ## Die Strecken
 

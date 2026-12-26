@@ -11876,7 +11876,7 @@ GLO_TH.gf.push(function gfSkyAir(C){const{N,H}=C;const G=C.GZ;
 });
 
 /* ================= Die große Flucht – mehr Stadt: Wahrzeichen, Läden, Laternen, Ampeln, Fußgänger, Verkehr ================= */
-const GF_LM=[['wheel',765,-45],['tv',-135,-405],['stadium',135,495],['church',-585,45],['fuel',585,405],['fountain',-135,225]];
+const GF_LM=[['wheel',765,-45],['tv',-135,-405],['stadium',135,495],['church',-585,45],['fuel',585,405],['fountain',-135,225],['garage',-225,135]];
 function gfInst(grp,geo,mat,n,shadow){const m=new THREE.InstancedMesh(geo,mat,Math.max(1,n));m.count=n;m.frustumCulled=false;if(shadow)m.castShadow=true;grp.add(m);return m;}
 /* ---------- footprints of towers, bank and landmarks; roofs and helipads; the group that only shows in the free city ---------- */
 GLO_TH.gf.push(function gfBase(C){const G=C.GZ,F=C.L.geo;G.gfBoxes=G.gfBoxes||[];G.gfShopN=G.gfBoxes.length;
@@ -11910,6 +11910,11 @@ GLO_TH.gf.push(function gfLandmarks(C){const G=C.GZ,K=gloKit(C),B=G.gfBoxes;cons
     for(let i=0;i<6;i++){const a=i/6*6.283+.5,bx=x+Math.cos(a)*15,bz=z+Math.sin(a)*15;K.box(thLam(0x7a5230),bx,bz,.6,1.05,3,.9,-a+Math.PI/2);K.cyl(dark,x+Math.cos(a+.52)*18,.5,z+Math.sin(a+.52)*18,.1,.14,4,6);K.sph(warm,x+Math.cos(a+.52)*18,4.8,z+Math.sin(a+.52)*18,.42,1,1,1,6);}
     for(let i=0;i<7;i++){const a=i/7*6.283,tx=x+Math.cos(a)*23,tz=z+Math.sin(a)*23;K.cyl(thLam(0x5a3e24),tx,.5,tz,.24,.3,2.6,5);K.sph(thLam(0x3f8a38),tx,4.4,tz,2.2,1,.9,1,7);}
     const c=K.col(x,z,9.6,-2,4);c.keep=1;}
+  {/* Garage: drive-in workshop, open towards the street */const[,x,z]=at('garage');const wall=thPh(0x4a5262,{shininess:20}),org=thPh(0xf28a1c,{shininess:40});K.cyl(pave,x,.5,z+6,30,30,.1,28);
+    K.box(wall,x,z-11,.5,7,30,1.2,0);K.box(wall,x-14.4,z-1.5,.5,7,1.2,20,0);K.box(wall,x+14.4,z-1.5,.5,7,1.2,20,0);K.box(wall,x,z-1.5,7,7.8,31,21,0);K.box(org,x,z+8.6,6.2,7.9,31.2,.5,0);K.box(thGlow(0xfff2c8),x,z-1.5,6.85,6.98,24,14,0);K.box(thGlow(0xf28a1c),x,z+8.9,5.9,6.15,31.2,.2,0);
+    lbSignBox(C,x,9.6,z+8.7,0,16,3,'GARAGE','#1c1e24','#f28a1c');K.box(dark,x-9,z-7,.5,1.1,4.6,2.2,0);K.box(red,x-9,z-7,1.1,2.4,4.2,1.9,0);[[10,-8],[11.6,-6.4],[9.4,-5.6]].forEach(([a,b])=>{K.cyl(dark,x+a,.5,z+b,.8,.8,1.5,10);});
+    [[-11,4],[11,4]].forEach(([a,b])=>{K.cyl(org,x+a,.5,z+b,.5,.5,1.2,8);K.cyl(thPh(0x2a7fd6),x+a+1.2,.5,z+b+.6,.5,.5,1.2,8);});
+    B.push([x-15,x+15,z-11.6,z-10.4,7],[x-15,x-13.8,z-11.6,z+8.5,7],[x+13.8,x+15,z-11.6,z+8.5,7],[x-11.4,x-6.6,z-8.2,z-5.8,3]);}
 });
 /* ---------- life in every street ---------- */
 GLO_TH.gf.push(function gfStreetLife(C){const G=C.GZ,F=C.L.geo,K=gloKit(C),R=rng(977),nav=gfNav(G,F),near=gfNear(C),N=nav.n,grp=C.grp,bg=gfBoxGrid(G);
@@ -12065,7 +12070,7 @@ function gfBust(){const S=GF.s;S.lives--;S.bust=0;S.caught++;AU.fall();
 /* ---------- HUD ---------- */
 function gfHudInit(){if(GF.bar)return;const st=document.createElement('style');st.textContent='#gfbar{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 84px);transform:translateX(-50%);width:min(64vw,300px);z-index:6;pointer-events:none;font:800 12px/1.2 system-ui,sans-serif;letter-spacing:.12em;color:#fff;text-align:center;text-shadow:0 1px 3px #000}#gfbar i{display:block;height:12px;margin-top:4px;border-radius:7px;background:rgba(10,14,30,.6);border:2px solid #fff;overflow:hidden}#gfbar b{display:block;height:100%;width:0;background:linear-gradient(90deg,#2a6aff,#ff3030)}#gfflash{position:fixed;inset:0;z-index:5;pointer-events:none;opacity:0}@media (prefers-reduced-motion:reduce){#gfflash{display:none}}';document.head.appendChild(st);
   const b=document.createElement('div');b.id='gfbar';b.hidden=true;b.innerHTML='<span>POLIZEI! GIB GAS!</span><i><b></b></i>';document.body.appendChild(b);const f=document.createElement('div');f.id='gfflash';document.body.appendChild(f);GF.bar=b;GF.fill=b.querySelector('b');GF.fl=f;}
-function gfFrame(dt){if(!GF.bar)return;const S=GF.s||GF.c;const on=!!(S&&level&&level.L.chase&&player&&state==='race'&&!S.over&&!S.won);
+function gfFrame(dt){if(GF.info&&!GF.info.hidden&&!(GF.c&&(state==='race'||state==='pause')))GF.info.hidden=true;if(!GF.bar)return;const S=GF.s||GF.c;const on=!!(S&&level&&level.L.chase&&player&&state==='race'&&!S.over&&!S.won);
   if(!on){if(!GF.bar.hidden)GF.bar.hidden=true;if(GF.flOn){GF.flOn=0;GF.fl.style.opacity=0;}return;}
   const show=S.bust>.03;if(GF.bar.hidden===show)GF.bar.hidden=!show;if(show)GF.fill.style.width=Math.round(Math.min(1,S.bust)*100)+'%';
   S.flash+=dt;const k=S.near<7?Math.min(1,(7-S.near)/3.5):0;const ph=k>0?1+(Math.floor(S.flash*2.5)%2):0;
@@ -12147,6 +12152,7 @@ function gfCityLand(r,dt,G,F){
     else if(Math.abs(r.x-b.x)<HW+.4&&r.z>b.z0-2){const u=Math.max(0,Math.min(1,(b.z1-r.z)/(b.z1-b.z0)));y=F.road-u*(F.road+.75);if(u>.62)gfCityVeh(r,'gfyacht');}
     else if(Math.abs(r.z-B.z)<5.6&&r.x>B.x0-3&&r.x<B.x1+3){y=Math.max(F.road,gfBridgeY(F,r.x));const sg=Math.sign(r.z-B.z);if(Math.abs(r.z-B.z)>5.2){r.z=B.z+sg*5.2;if(r.vz*sg>0)r.vz*=-.3;}}
     else{const g=gfLakeG(r.x,r.z,F),p=D+1.6;r.x-=g[0]*p;r.z-=g[1]*p;const vn=r.vx*g[0]+r.vz*g[1];if(vn>0){r.vx-=g[0]*vn*1.3;r.vz-=g[1]*vn*1.3;}}}
+  if(G.gfGame)y=gfRampJump(r,G,F,y,D,dt);
   if(r===player&&(r.liftCd||0)<=0)for(const l of G.gfLifts)if(Math.hypot(l.x-r.x,l.z-r.z)<4.4){gfCityRide(r,l,true);break;}
   return y;}
 function gfCitySea(r,dt,G,F){const D=gfLakeD(r.x,r.z,F),a=F.ramp1,b=F.ramp2;let y=-.75;const on1=Math.abs(r.z-a.z)<HW+.4&&r.x<a.x1+2,on2=Math.abs(r.x-b.x)<HW+.4&&r.z>b.z0-2;
@@ -12169,7 +12175,8 @@ function gfCityStep(r,dt){const C=GF.c,G=level.glo,F=level.L.geo;if(r.lift)retur
   const s=r.s,f=forward(r.h);let fs=r.vx*f.x+r.vz*f.z,lx=r.vx-f.x*fs,lz=r.vz-f.z*fs;
   r.h+=steer*2.7*(r.turnK||1)*(fs>=0?Math.max(.4,Math.min(1,fs/7)):Math.max(-1,Math.min(-.4,fs/7)))*dt;
   let mul=1;if(r.boostT>0){r.boostT-=dt;mul=1.4;}
-  if(hold)fs*=Math.exp(-5*dt);else if(thr>0){fs+=s.acc*thr*dt*(fs<s.max*mul*.5?1:.7);if(mul>1)fs+=28*dt;}else if(fs>.5)fs-=34*dt;else fs=Math.max(-9,fs-s.acc*.6*dt);
+  if(r===player&&C.tune)mul*=1+.07*C.tune;
+  if(hold)fs*=Math.exp(-5*dt);else if(thr>0){fs+=s.acc*thr*dt*(fs<s.max*mul*.5?1:.7);if(r.boostT>0)fs+=28*dt;}else if(fs>.5)fs-=34*dt;else fs=Math.max(-9,fs-s.acc*.6*dt);
   if(fs>s.max*mul)fs+=(s.max*mul-fs)*Math.min(1,dt*3);fs*=1-dt*.15;const gd=Math.exp(-s.grip*dt);lx*=gd;lz*=gd;
   if(r.tail)r.tail.emissive.setHex(thr<0&&!hold?0xff2020:0x4a0000);
   const f2=forward(r.h);r.vx=f2.x*fs+lx;r.vz=f2.z*fs+lz;r.x+=r.vx*dt;r.z+=r.vz*dt;
@@ -12205,7 +12212,7 @@ function gfCitySetup(){const G=level.glo,F=level.L.geo;const maxC=GFX.lvl>=3?10:
   if(C.police)for(let i=0;i<maxC;i++)C.cops.push(gfMakeCop(i));
   C.loot.items.forEach(it=>{it.got=false;});C.loot.g.visible=true;C.loot.dirty=true;C.total=C.loot.items.length;
   (G.gfLifts||[]).forEach(l=>{l.cab.position.y=l.rest;l.wait=0;l.busy=0;});(G.gfBlocks||[]).forEach(b=>{b.g.visible=false;});
-  player.roof=null;player.lift=null;player.landing=null;player.padArm=true;player.liftCd=0;gfHudInit();}
+  player.roof=null;player.lift=null;player.landing=null;player.padArm=true;player.liftCd=0;gfHudInit();gfGameSetup(C,G,F);}
 function gfCityTick(dt){const C=GF.c;if(!C||!player||state!=='race')return;const G=level.glo,F=level.L.geo,p=player;C.t+=dt;C.grace=Math.max(0,C.grace-dt);C.calm=Math.max(0,C.calm-dt);C.edgeT-=dt;p.liftCd=Math.max(0,(p.liftCd||0)-dt);
   if(C.won||C.over)return;const pk=GLO_VEH[p.vt].kind;
   if(!C.hello&&C.t>1.3){C.hello=1;toast('Freie Stadt: Fahr, wohin du willst, und sammle die Beutesäcke!');}
@@ -12213,11 +12220,12 @@ function gfCityTick(dt){const C=GF.c;if(!C||!player||state!=='race')return;const
   if(!C.hSea&&pk==='sea'){C.hSea=1;toast('Yacht! Zurück an Land kommst du über die beiden Rampen.');}
   if(!C.hLift&&pk==='land'&&!p.roof&&G.gfLifts.some(l=>Math.hypot(l.x-p.x,l.z-p.z)<70)){C.hLift=1;toast('Der Glasaufzug bringt dich aufs Dach – dort wartet der Hubschrauber!');}
   /* loot */
-  for(const it of C.loot.items){if(it.got)continue;const dx=it.x-p.x,dz=it.z-p.z;if(dx*dx+dz*dz<12.3&&Math.abs(p.y+1-it.y)<5){it.got=true;C.got.push(it);C.n++;C.loot.dirty=true;p.boostT=Math.max(p.boostT||0,.5);(AU.pling||AU.gift||AU.lap).call(AU);fxBurst(it.x,it.y,it.z,false);
+  for(const it of C.loot.items){if(it.got)continue;const dx=it.x-p.x,dz=it.z-p.z;if(dx*dx+dz*dz<12.3&&Math.abs(p.y+1-it.y)<5){it.got=true;C.got.push(it);C.n++;C.money+=500;if(C.n%8===0)C.heat++;C.loot.dirty=true;p.boostT=Math.max(p.boostT||0,.5);(AU.pling||AU.gift||AU.lap).call(AU);fxBurst(it.x,it.y,it.z,false);
       if(C.n>=C.total){C.won=true;p.finished=true;p.time=raceT;toast('Alle Beutesäcke gesammelt – die Stadt gehört dir!');AU.fanfare(true);endT=2.6;if(!save.gf)save.gf={};C.record=!save.gf.city||raceT<save.gf.city;if(C.record)save.gf.city=raceT;persist();setTimeout(()=>{if(state==='race'||state==='results')AU.play('win');},1500);return;}
-      toast(C.n%5===0?`${C.n} von ${C.total} Beutesäcken!`:`Beute! ${C.n} von ${C.total}`);}}
+      toast(C.n%5===0?`${C.n} von ${C.total} Beutesäcken!`:`Beute! +500 € · ${C.n} von ${C.total}`);}}
+  gfGameTick(C,G,F,dt,p,pk);
   if(!C.police){C.near=99;return;}
-  const st=Math.min(5,1+Math.floor(C.n/8));if(st>C.stars){toast(`Fahndungsstufe ${st} – noch mehr Polizei!`);AU.siren();}C.stars=st;
+  const st=Math.min(5,1+C.heat);if(st>C.stars){toast(`Fahndungsstufe ${st} – noch mehr Polizei!`);AU.siren();}C.stars=st;
   C.navT-=dt;if(C.navT<=0){C.navT=.4;gfNavFlood(C,C.nav.near(p.x,p.z));}
   let cars=0,boats=0,helis=0,near=99,close=0,lost=false;if(pk!==C.pk){if(C.pk)C.spawnT=Math.max(C.spawnT,7);C.pk=pk;}
   for(const r of C.cops){if(r.off)continue;const k=GLO_VEH[r.vt].kind,d=Math.hypot(r.x-p.x,r.z-p.z);let kill=false;
@@ -12239,7 +12247,7 @@ function gfCityTick(dt){const C=GF.c;if(!C||!player||state!=='race')return;const
   C.sirenT-=dt;if(near<60&&C.sirenT<=0){C.sirenT=.92;if(AU.cop)AU.cop(Math.max(.25,1-near/60));}}
 /* ---------- HUD, radar, result ---------- */
 function gfCityHud(){const C=GF.c;$('lPlace').textContent='Beute';const ll=$('lLap');if(ll)ll.textContent='Fahndung';$('lTime').textContent=C.police?'Versuche':'Zeit';
-  hPlace.innerHTML=`${C.n}<small>/${C.total}</small>`;hLap.innerHTML=C.police?`<span style="color:#ffd23a">★</span>${C.stars}<small>/5</small>`:'–';if(C.police)hTime.innerHTML=`${C.lives}<small>/3</small>`;else hTime.textContent=fmt(player.finished?player.time:raceT);}
+  hPlace.innerHTML=`${C.n}<small>/${C.total}</small>`;hLap.innerHTML=C.police?`<span style="color:#ffd23a">★</span>${C.stars}<small>/5</small>`:'–';if(C.police)hTime.innerHTML=`${C.lives}<small>/3</small>`;else hTime.textContent=fmt(player.finished?player.time:raceT);gfGameHud(C);}
 function gfCityMap(){const C=GF.c,F=level.L.geo,G=level.glo,g=mapG,S=208,c=S/2,sc=.34,p=player;g.clearRect(0,0,S,S);const X=x=>c+(x-p.x)*sc,Z=z=>c+(z-p.z)*sc,R=c/sc+50;
   g.strokeStyle='rgba(200,206,226,.5)';g.lineWidth=5;g.beginPath();for(let x=Math.ceil((p.x-R)/90)*90;x<p.x+R;x+=90){if(x<-990||x>1170)continue;g.moveTo(X(x),Math.max(0,Z(-920)));g.lineTo(X(x),Math.min(S,Z(760)));}for(let z=Math.ceil((p.z-R)/90)*90;z<p.z+R;z+=90){if(z<-920||z>760)continue;g.moveTo(Math.max(0,X(-990)),Z(z));g.lineTo(Math.min(S,X(1170)),Z(z));}g.stroke();
   const L=F.lake,lx=X(L.cx-L.hx),lz=Z(L.cz-L.hz),lw=L.hx*2*sc,lh=L.hz*2*sc,lr=L.r*sc;g.fillStyle='#2f7fc4';g.beginPath();g.moveTo(lx+lr,lz);g.arcTo(lx+lw,lz,lx+lw,lz+lh,lr);g.arcTo(lx+lw,lz+lh,lx,lz+lh,lr);g.arcTo(lx,lz+lh,lx,lz,lr);g.arcTo(lx,lz,lx+lw,lz,lr);g.closePath();g.fill();
@@ -12247,15 +12255,16 @@ function gfCityMap(){const C=GF.c,F=level.L.geo,G=level.glo,g=mapG,S=208,c=S/2,s
   g.fillStyle='#e8ecf4';{const a=F.ramp1,b=F.ramp2;g.fillRect(X(a.x0-6),Z(a.z)-4,(a.x1-a.x0+6)*sc,8);g.fillRect(X(b.x)-4,Z(b.z0),8,(b.z1-b.z0+6)*sc);}g.font='800 15px system-ui,sans-serif';g.textAlign='center';g.textBaseline='middle';for(const T of G.gfRoofs){g.fillStyle='#6ad8ff';g.fillRect(X(T.x)-9,Z(T.z)-9,18,18);g.fillStyle='#0c1424';g.fillText('H',X(T.x),Z(T.z)+1);}
   let nb=null,nd=1e9;for(const it of C.loot.items){if(it.got)continue;const d=Math.hypot(it.x-p.x,it.z-p.z);if(d<nd){nd=d;nb=it;}const x=X(it.x),z=Z(it.z);if(x<4||z<4||x>S-4||z>S-4)continue;g.fillStyle=it.k==='air'?'#ffffff':'#ffd23a';g.beginPath();g.arc(x,z,it.k==='air'?5:4.5,0,7);g.fill();if(it.k==='air'){g.strokeStyle='#ffd23a';g.lineWidth=2.5;g.stroke();}}
   if(nb){const x=X(nb.x),z=Z(nb.z);if(x<4||z<4||x>S-4||z>S-4){const a=Math.atan2(nb.z-p.z,nb.x-p.x),k=Math.min((c-9)/Math.abs(Math.cos(a)||1e-6),(c-9)/Math.abs(Math.sin(a)||1e-6));g.save();g.translate(c+Math.cos(a)*k,c+Math.sin(a)*k);g.rotate(a);g.fillStyle='#ffd23a';g.beginPath();g.moveTo(8,0);g.lineTo(-6,-7);g.lineTo(-6,7);g.closePath();g.fill();g.restore();}}
+  gfGameMap(g,X,Z,S,c,C,G,p);
   for(const r of C.cops){if(r.off)continue;const x=X(r.x),z=Z(r.z);if(x<3||z<3||x>S-3||z>S-3)continue;g.fillStyle=Math.floor(C.t*3)%2?'#ff4040':'#3a7aff';g.beginPath();g.arc(x,z,5.5,0,7);g.fill();}
   g.save();g.translate(c,c);g.rotate(-p.h);g.fillStyle=hex(p.c.color);g.strokeStyle='#fff';g.lineWidth=3;g.beginPath();g.moveTo(0,-11);g.lineTo(8,9);g.lineTo(0,5);g.lineTo(-8,9);g.closePath();g.fill();g.stroke();g.restore();}
 function gfCityResults(){const C=GF.c;state='results';pads.hidden=true;card.className='card';if(GF.bar){GF.bar.hidden=true;GF.fl.style.opacity=0;GF.flOn=0;}const b=save.gf&&save.gf.city;
   card.innerHTML=C.over?`<span class="eyebrow">${LEVELS[selLevel].name} · Freie Stadt</span><h1>Verhaftet!</h1>
   <p>Dreimal geschnappt – die Polizei hat dich gefangen. Bleib in Bewegung und weich aus, wenn ein Streifenwagen vor dir bremst!</p>
-  <table><tr><td>Beute</td><td class="t">${C.n} von ${C.total}</td></tr><tr><td>Zeit</td><td class="t">${fmt(raceT)}</td></tr></table>
+  <table><tr><td>Beute</td><td class="t">${C.n} von ${C.total}</td></tr><tr><td>Zeit</td><td class="t">${fmt(raceT)}</td></tr>${gfGameRows(C)}</table>
   <div class="btns"><button class="btn" id="again">Nochmal</button><button class="btn ghost" id="menu">Menü</button></div>`:`<span class="eyebrow">${LEVELS[selLevel].name} · Freie Stadt</span><h1>Alle Beute gesammelt!</h1>
   <p>${C.total} Beutesäcke auf Straßen, Dächern, dem See und in der Luft – du hast sie alle gefunden.${C.record?' Neue Bestzeit!':''}</p>
-  <table><tr><td>Zeit</td><td class="t">${fmt(player.time)}</td></tr>${b?`<tr><td>Bestzeit</td><td class="t">${fmt(b)}</td></tr>`:''}<tr><td>Polizei</td><td class="t">${C.police?`an · ${C.lives} von 3 Versuchen übrig`:'aus'}</td></tr></table>
+  <table><tr><td>Zeit</td><td class="t">${fmt(player.time)}</td></tr>${b?`<tr><td>Bestzeit</td><td class="t">${fmt(b)}</td></tr>`:''}<tr><td>Polizei</td><td class="t">${C.police?`an · ${C.lives} von 3 Versuchen übrig`:'aus'}</td></tr>${gfGameRows(C)}</table>
   <div class="btns"><button class="btn" id="again">Nochmal</button><button class="btn ghost" id="menu">Menü</button></div>`;overlay.hidden=false;$('again').onclick=startRace;$('menu').onclick=showMenu;}
 /* ---------- scene: roofs, helipads, the loot ---------- */
 GLO_TH.gf.push(function gfFreeScene(C){const G=C.GZ,F=C.L.geo,K=gloKit(C);G.gfBoxes=G.gfBoxes||[];
@@ -12273,6 +12282,76 @@ GLO_TH.gf.push(function gfFreeScene(C){const G=C.GZ,F=C.L.geo,K=gloKit(C);G.gfBo
   const Lt=G.gfLoot={g,items,dirty:true};let t=0;const Z=gloMat(0,-999,0,0,0,0,.001,.001,.001).clone();
   C.animFns.push(dt=>{if(!g.visible)return;t+=dt;items.forEach((it,i)=>{bag.setMatrixAt(i,it.got?Z:gloMat(it.x,it.y-.9+Math.sin(t*2+i)*.22,it.z,0,t*1.5+i,0,1.45,1.45,1.45));});bag.instanceMatrix.needsUpdate=true;
     if(Lt.dirty){Lt.dirty=false;items.forEach((it,i)=>{halo.setMatrixAt(i,it.got?Z:gloMat(it.x,it.y-1.0,it.z));beam.setMatrixAt(i,it.got?Z:gloMat(it.x,it.y+10,it.z));});halo.instanceMatrix.needsUpdate=true;beam.instanceMatrix.needsUpdate=true;}});
+});
+
+/* ================= Freie Stadt – Spielideen: Geld, Bankraub, Garage, Paket-Aufträge, Stunt-Rampen, Turbo, Herzen ================= */
+const gfEuro=v=>Math.round(v).toLocaleString('de-DE')+' €';
+function gfRampH(G,x,z){for(const q of G.gfGame.ramps){const dx=x-q.x,dz=z-q.z;if(Math.abs(dx)>6||Math.abs(dz)>6)continue;const u=Math.abs(dx*q.ax+dz*q.az),v=Math.abs(-dx*q.az+dz*q.ax);if(u<4.5&&v<4)return 1.7*(1-u/4.5);}return 0;}
+function gfRampJump(r,G,F,y,D,dt){const gh=D<=-1.6?gfRampH(G,r.x,r.z):0;
+  if(r.jv!=null){r.jv-=32*dt;r.jy+=r.jv*dt;r.jt+=dt;if(r.jy<=gh){r.jy=gh;r.jv=null;if(r===player){AU.land();const C=GF.c;if(C&&r.jt>.5){C.stunts++;C.money+=200;toast('Stunt-Sprung! +200 €');}}}r.rh=0;return F.road+r.jy;}
+  const sp=Math.hypot(r.vx,r.vz);if((r.rh||0)>1.2&&gh<r.rh-.02&&sp>15){r.jv=Math.min(13,sp*.36);r.jy=r.rh;r.jt=0;r.rh=0;if(r===player)AU.jump();return F.road+r.jy;}
+  r.rh=gh;return Math.max(y,F.road+gh);}
+function gfRepaint(r,col){const W=r.world;for(const k in W.M){W.G.remove(W.M[k].g);freeGeo(W.M[k].g);}W.M={};r.c=W.c=Object.assign({},r.c,{color:col});gfCityVeh(r,'gfcar',true);}
+function gfGameSetup(C,G,F){const M=G.gfGame;Object.assign(C,{money:0,heat:0,bankT:0,robbed:0,jobs:0,stunts:0,tune:0,job:null,garArm:true,jobCd:0});M.hearts.forEach(h=>{h.t=0;});M.dirty=true;M.target.g.visible=false;
+  if(!GF.info){const st=document.createElement('style');st.textContent='#gfinfo{position:fixed;left:12px;top:calc(env(safe-area-inset-top,0px) + 58px);z-index:6;pointer-events:none;font:800 13px/1.2 system-ui,sans-serif;color:#ffd23a;background:rgba(24,18,12,.74);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:5px 10px;max-width:70vw;white-space:nowrap}#gfinfo b{color:#fff;font-weight:700}';document.head.appendChild(st);const d=document.createElement('div');d.id='gfinfo';d.hidden=true;document.body.appendChild(d);GF.info=d;}}
+function gfGameTick(C,G,F,dt,p,pk){const M=G.gfGame;C.bankT=Math.max(0,C.bankT-dt);C.jobCd=Math.max(0,C.jobCd-dt);const land=pk==='land'&&!p.roof&&!p.lift&&p.y<4;const near=(m,r)=>land&&Math.abs(p.x-m.x)<r&&Math.abs(p.z-m.z)<r&&Math.hypot(p.x-m.x,p.z-m.z)<r;
+  /* bank robbery */
+  M.bank.g.visible=C.bankT<=0;if(C.bankT<=0&&near(M.bank,5)){C.bankT=180;C.robbed++;C.money+=5000;C.heat=Math.min(4,C.heat+2);toastQ.length=0;toast('Banküberfall! +5.000 € – Alarm! Nichts wie weg!');AU.siren();(AU.gift||AU.lap).call(AU);if(C.police)C.spawnT=Math.min(C.spawnT,1.5);fxBurst(M.bank.x,2,M.bank.z,false);}
+  /* garage */
+  if(!near(M.garage,9))C.garArm=true;else if(C.garArm&&near(M.garage,4.6)){C.garArm=false;gfGarageOpen();return;}
+  /* parcel jobs */
+  M.picks.forEach(m=>{m.g.visible=!C.job&&C.jobCd<=0;});
+  if(!C.job){if(C.jobCd<=0)for(const m of M.picks)if(near(m,5.5)){const nv=C.nav.n;let tgt=null;for(let t=0;t<60&&!tgt;t++){const q=nv[Math.floor(Math.random()*nv.length)],d=Math.hypot(q.x-m.x,q.z-m.z);if(d>320&&d<720&&q.e.length>1)tgt=q;}if(!tgt)break;const d=Math.hypot(tgt.x-m.x,tgt.z-m.z);C.job={x:tgt.x,z:tgt.z,t:d/17+24};M.target.x=tgt.x;M.target.z=tgt.z;M.target.g.position.set(tgt.x,F.road,tgt.z);M.target.g.visible=true;toast('Paket geladen! Bring es zur Fahne auf der Karte – schnell!');AU.beep(true);break;}}
+  else{C.job.t-=dt;if(near(C.job,7)){const pay=1500+Math.round(Math.max(0,C.job.t))*20;C.money+=pay;C.jobs++;C.job=null;C.jobCd=12;M.target.g.visible=false;toast(`Paket geliefert! +${gfEuro(pay)}`);(AU.gift||AU.lap).call(AU);fxBurst(p.x,2,p.z,false);}
+    else if(C.job.t<=0){C.job=null;C.jobCd=8;M.target.g.visible=false;toast('Zu spät – der Auftrag ist geplatzt.');AU.fall();}}
+  /* turbo pads and hearts */
+  if(land&&(p.padCd||0)<=0)for(const q of M.pads)if(Math.abs(p.x-q.x)<3.4&&Math.abs(p.z-q.z)<3.4){p.boostT=1.8;p.padCd=2.5;toast('Turbo!');AU.boost();break;}p.padCd=Math.max(0,(p.padCd||0)-dt);
+  for(const h of M.hearts){if(h.t>0){h.t-=dt;if(h.t<=0)M.dirty=true;continue;}if(C.police&&C.lives<3&&near(h,3.6)){C.lives++;h.t=120;M.dirty=true;toast('Herz! Ein Versuch mehr.');(AU.gift||AU.lap).call(AU);}}}
+/* the garage menu: the game waits while you choose */
+function gfGarageOpen(){const C=GF.c;if(!C||state!=='race')return;pauseFrom='race';state='pause';AU.duck(true);input.l=input.r=input.b=false;gfGarageCard();overlay.hidden=false;}
+function gfGarageCard(msg){const C=GF.c;card.className='card';const bs='padding:9px 8px;font-size:14px;line-height:1.25;min-height:0;margin:0;width:100%';const b=(id,t,sub,cost,ok)=>`<button class="btn ${ok?'':'ghost'}" id="${id}" ${ok?'':'disabled'} style="${bs}${ok?'':';opacity:.45'}">${t} · ${gfEuro(cost)}<br><small style="font-weight:500;opacity:.85">${sub}</small></button>`;
+  card.innerHTML=`<span class="eyebrow">Garage · Lack &amp; Tuning</span><h1 style="margin:2px 0">${gfEuro(C.money)}</h1><p style="margin:4px 0">${msg||'Hier bist du sicher. Was soll gemacht werden?'}</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px">${b('gpaint','Umlackieren',C.police?'neue Farbe – die Polizei erkennt dich nicht mehr':'neue Farbe für dein Auto',500,C.money>=500)}${b('gfix','Reparieren',C.police?`alle 3 Versuche zurück (jetzt ${C.lives})`:'nur mit Polizei nötig',1000,C.police&&C.lives<3&&C.money>=1000)}${b('gtune','Tuning',C.tune>=3?'Motor ist voll ausgebaut':`schnellerer Motor, Stufe ${C.tune+1} von 3`,2000,C.tune<3&&C.money>=2000)}<button class="btn ghost" id="gclose" style="${bs}">Weiterfahren<br><small style="font-weight:500;opacity:.85">raus aus der Garage</small></button></div>`;
+  const cols=[0x2a7fd6,0x2f9a54,0xf2c418,0xd83a8a,0x8a4ad8,0xf4f4f0,0x22242a,0xff5f14,0x18b8c8];
+  $('gpaint').onclick=()=>{if(C.money<500)return;C.money-=500;let c;do{c=cols[Math.floor(Math.random()*cols.length)];}while(c===player.c.color);gfRepaint(player,c);C.heat=0;C.stars=1;C.bust=0;C.cops.forEach(q=>{if(!q.off)gfDespawn(q);});C.spawnT=22;C.grace=4;(AU.gift||AU.lap).call(AU);gfGarageCard(C.police?'Frisch lackiert – die Fahndung ist zurück auf Stufe 1!':'Frisch lackiert!');};
+  $('gfix').onclick=()=>{if(C.money<1000||C.lives>=3)return;C.money-=1000;C.lives=3;(AU.gift||AU.lap).call(AU);gfGarageCard('Repariert – du hast wieder 3 Versuche.');};
+  $('gtune').onclick=()=>{if(C.money<2000||C.tune>=3)return;C.money-=2000;C.tune++;AU.boost();gfGarageCard(`Tuning Stufe ${C.tune} eingebaut – dein Wagen ist schneller!`);};
+  $('gclose').onclick=gfGarageClose;}
+function gfGarageClose(){const C=GF.c,M=level.glo.gfGame.garage;if(C&&player){player.x=M.x;player.z=M.z;player.h=M.hOut;player.vx=player.vz=0;camH=player.h;C.garArm=false;C.grace=Math.max(C.grace,2);}resume();}
+function gfGameHud(C){const I=GF.info;if(!I)return;if(I.hidden)I.hidden=false;let t=gfEuro(C.money);if(C.job){const d=Math.round(Math.hypot(C.job.x-player.x,C.job.z-player.z));t+=` <b>· Paket ${Math.ceil(C.job.t)} s · ${d} m</b>`;}else if(C.bankT>0)t+=` <b>· Bank zu ${Math.ceil(C.bankT)} s</b>`;if(C.tune)t+=` <b>· Tuning ${C.tune}</b>`;if(I.innerHTML!==t)I.innerHTML=t;}
+function gfGameRows(C){return `<tr><td>Geld</td><td class="t">${gfEuro(C.money)}</td></tr><tr><td>Banküberfälle</td><td class="t">${C.robbed}</td></tr><tr><td>Paket-Aufträge</td><td class="t">${C.jobs}</td></tr><tr><td>Stunt-Sprünge</td><td class="t">${C.stunts}</td></tr>`;}
+function gfGameMap(g,X,Z,S,c,C,G,p){const M=G.gfGame;const inb=(x,z)=>x>8&&z>8&&x<S-8&&z<S-8;const sq=(m,col,ch,fg)=>{const x=X(m.x),z=Z(m.z);if(!inb(x,z))return;g.fillStyle=col;g.fillRect(x-9,z-9,18,18);g.fillStyle=fg||'#0c1424';g.fillText(ch,x,z+1);};
+  g.fillStyle='#ffd23a';for(const q of M.ramps){const x=X(q.x),z=Z(q.z);if(!inb(x,z))continue;g.beginPath();g.moveTo(x,z-5);g.lineTo(x+5,z+4);g.lineTo(x-5,z+4);g.closePath();g.fill();}
+  if(C.bankT<=0)sq(M.bank,'#3ad86a','€');sq(M.garage,'#f28a1c','G');if(!C.job&&C.jobCd<=0)for(const m of M.picks)sq(m,'#ffffff','!');
+  for(const h of M.hearts){if(h.t>0)continue;const x=X(h.x),z=Z(h.z);if(!inb(x,z))continue;g.fillStyle='#ff4060';g.beginPath();g.arc(x,z,5,0,7);g.fill();}
+  if(C.job){const x=X(C.job.x),z=Z(C.job.z);g.fillStyle='#ff4ad8';if(inb(x,z)){g.beginPath();g.arc(x,z,8,0,7);g.fill();g.fillStyle='#fff';g.fillText('⚑',x,z+1);}else{const a=Math.atan2(C.job.z-p.z,C.job.x-p.x),k=Math.min((c-11)/Math.abs(Math.cos(a)||1e-6),(c-11)/Math.abs(Math.sin(a)||1e-6));g.save();g.translate(c+Math.cos(a)*k,c+Math.sin(a)*k);g.rotate(a);g.beginPath();g.moveTo(11,0);g.lineTo(-7,-9);g.lineTo(-7,9);g.closePath();g.fill();g.restore();}}}
+/* ---------- scene: markers, ramps, pads, hearts (only shown in the free city) ---------- */
+GLO_TH.gf.push(function gfGameScene(C){const G=C.GZ,F=C.L.geo,grp=G.gfCityG,nav=gfNav(G,F),R=rng(2024),N=nav.n,bg=gfBoxGrid(G);const spin=[];
+  const mark=(x,z,col,txt,sub)=>{const g=new THREE.Group();g.position.set(x,F.road,z);const ring=new THREE.Mesh(new THREE.RingGeometry(3.4,4.5,28).rotateX(-Math.PI/2),new THREE.MeshBasicMaterial({color:col,transparent:true,opacity:.85,depthWrite:false,blending:THREE.AdditiveBlending,side:THREE.DoubleSide}));ring.position.y=.12;ring.renderOrder=3;g.add(ring);
+    const beam=new THREE.Mesh(new THREE.CylinderGeometry(.5,.5,16,8,1,true),new THREE.MeshBasicMaterial({color:col,transparent:true,opacity:.22,depthWrite:false,blending:THREE.AdditiveBlending,side:THREE.DoubleSide}));beam.position.y=8;beam.renderOrder=3;g.add(beam);
+    const t=tex(256,128,(c,w,h)=>{c.fillStyle='#14161c';c.fillRect(0,0,w,h);c.strokeStyle='#'+col.toString(16).padStart(6,'0');c.lineWidth=10;c.strokeRect(5,5,w-10,h-10);c.fillStyle='#ffffff';c.textAlign='center';c.textBaseline='middle';c.font='800 54px system-ui,Arial,sans-serif';c.fillText(txt,w/2,sub?48:66);if(sub){c.fillStyle='#'+col.toString(16).padStart(6,'0');c.font='800 26px system-ui,Arial,sans-serif';c.fillText(sub,w/2,98);}});
+    const sign=new THREE.Mesh(new THREE.PlaneGeometry(5.6,2.8),new THREE.MeshBasicMaterial({map:t,side:THREE.DoubleSide}));sign.position.y=7.2;g.add(sign);spin.push(sign);g.traverse(o=>{o.frustumCulled=false;});grp.add(g);return{g,x,z};};
+  const[bx,bz]=F.bank,gl=GF_LM.find(l=>l[0]==='garage');const M=G.gfGame={bank:mark(bx,bz+38,0x3ad86a,'BANK','+5.000 €'),garage:Object.assign(mark(gl[1],gl[2]-2,0xf28a1c,'GARAGE','Lack · Tuning'),{hOut:Math.PI}),picks:[],hearts:[],ramps:[],pads:[],dirty:true};
+  const ok=(x,z)=>gfLakeD(x,z,F)<-14&&!bg.at(x,z).some(b=>b[5]==null&&x>b[0]-6&&x<b[1]+6&&z>b[2]-6&&z<b[3]+6);
+  const E=[];N.forEach((a,ai)=>a.e.forEach(bi=>{const b=N[bi];if(bi>ai&&Math.abs(b.x-a.x)+Math.abs(b.z-a.z)<100&&a.e.length>2&&b.e.length>2)E.push({a,b,dx:(b.x-a.x)/90,dz:(b.z-a.z)/90,mx:(a.x+b.x)/2,mz:(a.z+b.z)/2});}));for(let i=E.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[E[i],E[j]]=[E[j],E[i]];}
+  const used=[];const far=(x,z,d)=>used.every(q=>Math.hypot(q[0]-x,q[1]-z)>d)&&Math.hypot(x-C.P[0].x,z-C.P[0].z)>60;
+  /* parcel stations */
+  [[-270,270],[540,360],[-90,-360],[810,-90]].forEach(([px,pz])=>{let b=null,bd=1e9;for(const e of E){const d=Math.hypot(e.mx-px,e.mz-pz);if(d<bd&&ok(e.mx,e.mz)){bd=d;b=e;}}if(!b)return;const x=b.mx+b.dz*5,z=b.mz-b.dx*5;used.push([b.mx,b.mz]);M.picks.push(mark(x,z,0xffffff,'PAKET','Auftrag'));});
+  M.target=mark(0,0,0xff4ad8,'ZIEL','Paket abgeben');M.target.g.visible=false;
+  /* stunt ramps: a ridge across the street, jump from either side */
+  for(const e of E){if(M.ramps.length>=7)break;if(Math.abs(e.mx)>650||Math.abs(e.mz)>520||!ok(e.mx,e.mz)||!far(e.mx,e.mz,170))continue;used.push([e.mx,e.mz]);M.ramps.push({x:e.mx,z:e.mz,ax:e.dx,az:e.dz});}
+  {const sh=new THREE.Shape();sh.moveTo(-4.5,0);sh.lineTo(0,1.7);sh.lineTo(4.5,0);sh.closePath();const geo=new THREE.ExtrudeGeometry(sh,{depth:8,bevelEnabled:false});geo.translate(0,0,-4);geo.rotateY(Math.PI/2);/* ridge now runs along local x, slopes along local z */
+    const rt=tex(128,128,(c,w,h)=>{c.fillStyle='#f2c418';c.fillRect(0,0,w,h);c.fillStyle='#1c1e24';for(let i=-4;i<8;i++){c.beginPath();c.moveTo(i*32,0);c.lineTo(i*32+16,0);c.lineTo(i*32+16+h,h);c.lineTo(i*32+h,h);c.closePath();c.fill();}});rt.wrapS=rt.wrapT=THREE.RepeatWrapping;rt.repeat.set(.25,.25);
+    const rm=gfInst(grp,geo,new THREE.MeshLambertMaterial({map:rt}),M.ramps.length,true);M.ramps.forEach((q,i)=>rm.setMatrixAt(i,gloMat(q.x,F.road-.08,q.z,0,Math.atan2(q.ax,q.az),0)));}
+  /* turbo pads */
+  for(const e of E){if(M.pads.length>=12)break;if(!ok(e.mx,e.mz)||!far(e.mx,e.mz,120))continue;used.push([e.mx,e.mz]);M.pads.push({x:e.mx,z:e.mz});}
+  {const pt=tex(128,128,(c,w,h)=>{c.clearRect(0,0,w,h);c.fillStyle='rgba(40,220,255,.35)';c.fillRect(6,6,w-12,h-12);c.fillStyle='#bff6ff';c.beginPath();c.moveTo(74,10);c.lineTo(34,70);c.lineTo(60,70);c.lineTo(50,118);c.lineTo(96,52);c.lineTo(68,52);c.closePath();c.fill();});
+    const pm=gfInst(grp,new THREE.PlaneGeometry(6,6).rotateX(-Math.PI/2),new THREE.MeshBasicMaterial({map:pt,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,polygonOffset:true,polygonOffsetFactor:-6,polygonOffsetUnits:-6}),M.pads.length);pm.renderOrder=3;M.pads.forEach((q,i)=>pm.setMatrixAt(i,gloMat(q.x,F.road+.02,q.z)));}
+  /* hearts */
+  {const at=n=>GF_LM.find(l=>l[0]===n);const f=at('fountain'),s=at('stadium'),t=at('tv'),w=at('wheel');[[f[1]-17,f[2]],[s[1],s[2]+37],[t[1],t[2]+22],[w[1]-20,w[2]]].forEach(([x,z])=>M.hearts.push({x,z,t:0}));
+    const hs=new THREE.Shape();hs.moveTo(0,-.9);hs.bezierCurveTo(1.6,.2,1.2,1.3,0,.6);hs.bezierCurveTo(-1.2,1.3,-1.6,.2,0,-.9);const hg=new THREE.ExtrudeGeometry(hs,{depth:.5,bevelEnabled:false});hg.translate(0,0,-.25);
+    const hm=gfInst(grp,hg,new THREE.MeshPhongMaterial({color:0xff3050,emissive:0x8a1020,shininess:80}),M.hearts.length);let t0=0;const Z0=gloMat(0,-999,0,0,0,0,.001,.001,.001).clone();
+    C.animFns.push(dt=>{if(!grp.visible)return;t0+=dt;M.hearts.forEach((h,i)=>hm.setMatrixAt(i,h.t>0?Z0:gloMat(h.x,F.road+1.6+Math.sin(t0*2.4+i)*.2,h.z,0,t0*1.8,0,1.3,1.3,1.3)));hm.instanceMatrix.needsUpdate=true;spin.forEach((q,i)=>{q.rotation.y=t0*.9+i;});});}
 });
 
 const AU=(function(){
