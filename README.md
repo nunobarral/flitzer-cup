@@ -48,7 +48,7 @@ Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in e
 
 ## Technik
 
-- Eine einzige Datei: `index.html` (HTML, CSS und JavaScript)
+- Das Spiel steckt in `index.html` (HTML, CSS und JavaScript); die 3D-Menschen und der Palast liegen gepackt in `assets/`
 - 3D-Grafik mit [three.js](https://threejs.org/) r128 (wird von cdnjs geladen)
 - Grafik: Schatten, lineares Licht mit Filmkurve, Himmel mit Wolken, Spiegelungen, Leuchteffekt und Umgebungsschatten; einstellbar (Auto, Hoch, Mittel, Einfach) unter Einstellungen → Grafik
 - Musik und Geräusche werden live im Browser erzeugt (Web Audio), alle Melodien sind eigene Kompositionen
@@ -74,3 +74,14 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Der Hubschrauber landet überall: Straße, Dach, Insel, See (Knopf LANDEN, Taste Enter)
 - Auf der Insel aussteigen (aus Hubschrauber oder Yacht) und zu Fuß laufen: Joystick oder Pfeiltasten/WASD, Springen mit Leertaste
 - Inselpalast zum Hineingehen: Festsaal, Speisesaal und Bibliothek, Thronsaal und Schlafzimmer, Dachterrasse mit Pool – mit 10 versteckten Juwelen
+- Echte 3D-Menschen mit Skelett-Animation (Gehen, Laufen, Springen, Sitzen, Reden, Tanzen): Spielfigur, König, Königin, Wachen, Gäste und die Fußgänger der Stadt
+- Palast neu gebaut, mit vorberechnetem Licht (Blender Cycles): Kronleuchter, Marmor, Parkett, Vorhänge, Säulen, Gemälde
+- Überall in der freien Stadt aussteigen (Knopf AUSSTEIGEN, Taste E) und zu Fuß gehen; AUTO HOLEN bringt den Wagen zurück
+- Riesenrad fahren: hingehen, RIESENRAD drücken, mit dem Joystick umschauen
+- Alle Geschäfte sind begehbar (Café, Imbiss, Markt, Modeladen, Spiel- und Buchladen, Blumenladen, Empfang) mit Verkäufern, Kunden und Dingen zum Kaufen
+
+## Fremde Bestandteile
+
+- Menschen und Bewegungen: [Quaternius](https://quaternius.com) (CC0)
+- [three.js](https://threejs.org/) r128 (MIT), [fflate](https://github.com/101arrowz/fflate) (MIT), Lizenzen in `lib/`
+- Schriften Bungee und Chakra Petch (OFL), Lizenzen in `fonts/`
