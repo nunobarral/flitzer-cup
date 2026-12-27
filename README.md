@@ -79,6 +79,8 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Überall in der freien Stadt aussteigen (Knopf AUSSTEIGEN, Taste E) und zu Fuß gehen; AUTO HOLEN bringt den Wagen zurück
 - Riesenrad fahren: hingehen, RIESENRAD drücken, mit dem Joystick umschauen
 - Alle Geschäfte sind begehbar (Café, Imbiss, Markt, Modeladen, Spiel- und Buchladen, Blumenladen, Empfang) mit Verkäufern, Kunden und Dingen zum Kaufen
+- Kirche neu gebaut und begehbar: Buntglasfenster, Orgel, Altar, Bänke, Kerzen anzünden
+- Fernsehturm neu gebaut: mit dem Aufzug in die Aussichtskugel auf 157 m, mit Fernrohren und Café
 
 ## Fremde Bestandteile
 
