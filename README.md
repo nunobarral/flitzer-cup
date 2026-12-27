@@ -72,3 +72,5 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Nach der dritten Verhaftung geht es im Gefängnis weiter: ausbrechen und weiterspielen
 - Motorrad statt Auto, im Menü oder jederzeit per Knopf (Taste M)
 - Der Hubschrauber landet überall: Straße, Dach, Insel, See (Knopf LANDEN, Taste Enter)
+- Auf der Insel aussteigen (aus Hubschrauber oder Yacht) und zu Fuß laufen: Joystick oder Pfeiltasten/WASD, Springen mit Leertaste
+- Inselpalast zum Hineingehen: Festsaal, Speisesaal und Bibliothek, Thronsaal und Schlafzimmer, Dachterrasse mit Pool – mit 10 versteckten Juwelen
