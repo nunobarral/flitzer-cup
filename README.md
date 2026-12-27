@@ -59,3 +59,16 @@ Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in e
 1. Im Repository auf **Settings → Pages** gehen.
 2. Bei **Source** „Deploy from a branch“ wählen, Branch **main**, Ordner **/ (root)**, dann **Save**.
 3. Nach ein bis zwei Minuten ist das Spiel unter `https://<dein-name>.github.io/flitzer-cup/` spielbar.
+
+## Als App installieren
+
+Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-App (PWA) und läuft nach dem ersten Start auch ohne Internet.
+
+- **Android (Chrome):** im Menü auf „Als App aufs Handy“ tippen oder ⋮ → „App installieren“
+- **iPhone (Safari):** Teilen → „Zum Home-Bildschirm“
+
+## Neu in „Die große Flucht“
+
+- Nach der dritten Verhaftung geht es im Gefängnis weiter: ausbrechen und weiterspielen
+- Motorrad statt Auto, im Menü oder jederzeit per Knopf (Taste M)
+- Der Hubschrauber landet überall: Straße, Dach, Insel, See (Knopf LANDEN, Taste Enter)
