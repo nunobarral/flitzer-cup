@@ -1,6 +1,6 @@
 # Flitzer-Cup 🏎️
 
-Ein 3D-Rennspiel für den Browser – mit 40 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 41 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -43,6 +43,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | 19 | Amphibien-Küste | 38 | Wolkenkratzer-Flug (Hubschrauber) |
 | | | 39 | Supercar-Küstenrennen (Sportwagen, Truck-Sprung, Brücken) |
 | | | 40 | Die große Flucht (Polizei-Verfolgung, Yacht, Glasaufzug, Hubschrauber) |
+| | | 41 | Stockcar-Oval (16 Wagen, Steilkurven, Windschatten, Boxenstopp) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
@@ -69,6 +70,16 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 
 - **Android (Chrome):** im Menü auf „Als App aufs Handy“ tippen oder ⋮ → „App installieren“
 - **iPhone (Safari):** Teilen → „Zum Home-Bildschirm“
+
+## Stockcar-Oval
+
+- Oval mit 24 Grad steilen Kurven, großen Tribünen und Boxengasse; 7 Runden, 8, 12 oder 16 Wagen
+- Fliegender Start hinter dem Safety-Car
+- Windschatten: dicht hinter einem Wagen fährst du schneller und kannst mit Schwung überholen
+- Die Reifen nutzen sich ab: Knopf BOX (Taste B oder Enter) meldet den Boxenstopp an, die Einfahrt fährt der Autopilot
+- Gelbe Balken am Bildrand zeigen, dass links oder rechts ein Wagen neben dir ist
+- Das Rennen beginnt am Nachmittag und endet unter Flutlicht
+- Fahrer, Lackierungen, Werbung und Musik sind erfunden
 
 ## Neu in „Die große Flucht“
 
