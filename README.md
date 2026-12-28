@@ -82,6 +82,14 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Kirche neu gebaut und begehbar: Buntglasfenster, Orgel, Altar, Bänke, Kerzen anzünden
 - Fernsehturm neu gebaut: mit dem Aufzug in die Aussichtskugel auf 157 m, mit Fernrohren und Café
 
+## Schönere 3D-Bauten auf allen Strecken
+
+- Fenster mit echter Tiefe und Spiegelung, Relief auf Mauern und Straßen, abgerundete Kanten
+- Häuser mit Gesimsen, Balkonen, Gauben und Schornsteinen; Hochhäuser mit Pfeilern, Simsen und Dachaufbauten
+- Laubbäume und Tannen mit echten Zweigen, zerklüftete Berge und Eisberge
+- Stadion, Bank, Gefängnis, Garage, Tankstelle und Autos der freien Stadt überarbeitet
+- Die Stufen unter Einstellungen → Grafik schalten Details ab, wenn es ruckelt
+
 ## Fremde Bestandteile
 
 - Menschen und Bewegungen: [Quaternius](https://quaternius.com) (CC0)
