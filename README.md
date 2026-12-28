@@ -104,6 +104,15 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Tiere neu: Drache mit Flughaut, Ritterpferd mit Decke und Sattel, Nilpferd-Fähre
 - Nur teilweise geändert: Autoscooter (neuer Fahrer) und Piratenschiff (neuer Rumpf); der Rentierschlitten ist wie vorher
 
+## Alle Strecken überarbeitet
+
+- Tisch-Strecken: rund 95 neu modellierte Gegenstände, dazu Räume im Hintergrund (Küche, Werkstatt, Kinderzimmer, Labor)
+- Städte: Brandenburger Tor, Reichstag, Siegessäule, Fernsehturm, Dom, Markusdom, Dogenpalast, Santa Maria della Salute, Buckingham Palace und St. Paul’s neu gebaut
+- Weltreise: India Gate, Häuser in Indien und San Francisco, Cable Car, Felsen im Monument Valley, Segelboote, Elefant
+- Gras, Blumen, Büsche und Steine an den Streckenrändern, Korallen und Seegras unter Wasser, neue Wolken und Eisberge
+- Neue Tunnel, Brücken, Sprungrampen, Leitplanken, Laternen, Bojen, Ringe und Starttore
+- Behoben: Häuser in Lissabon mit nur einer Wand, Wolken in der Tiefsee, Berliner Bär ohne Kopf, Fenster der Weihnachtsfabrik
+
 ## Bedienung
 
 - Menü mit vier Bereichen: Start, Strecken (nach Gruppen), Fahrzeuge, Optionen; eigenes Layout für das Querformat
