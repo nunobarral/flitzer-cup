@@ -48,10 +48,13 @@ Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in e
 
 ## Technik
 
-- Das Spiel steckt in `index.html` (HTML, CSS und JavaScript); die 3D-Menschen und der Palast liegen gepackt in `assets/`
+- Das Spiel steckt in `index.html` (HTML, CSS und JavaScript); die 3D-Menschen, der Palast und die Aufnahmen liegen gepackt in `assets/`
 - 3D-Grafik mit [three.js](https://threejs.org/) r128 (wird von cdnjs geladen)
 - Grafik: Schatten, lineares Licht mit Filmkurve, Himmel mit Wolken, Spiegelungen, Leuchteffekt und Umgebungsschatten; einstellbar (Auto, Hoch, Mittel, Einfach) unter Einstellungen → Grafik
-- Musik und Geräusche werden live im Browser erzeugt (Web Audio), alle Melodien sind eigene Kompositionen
+- Musik, Motoren und die meisten Geräusche werden live im Browser erzeugt (Web Audio), alle Melodien sind eigene Kompositionen; dazu kommen 46 kurze freie Aufnahmen (Reifen, Blech, Glas, Wasser, Publikum, Tiere) in `assets/sfx.bin.gz`
+- Jede Fahrzeugart hat ihren eigenen Motor mit Gängen und Last, Gegner und Polizei hört man von links und rechts, die Musik wird in der letzten Runde und bei der Verfolgung dichter
+- Lautstärke für Musik und Effekte einzeln einstellbar (Optionen und Pause)
+- Reifenspuren, Rauch, Funken, Gischt und Konfetti liegen in drei gemeinsamen Netzen und kosten kaum Leistung
 - Der Spielstand (freigeschaltete Strecken, Bestzeiten) wird im Browser gespeichert
 
 ## Online stellen mit GitHub Pages
@@ -123,5 +126,6 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 ## Fremde Bestandteile
 
 - Menschen und Bewegungen: [Quaternius](https://quaternius.com) (CC0)
+- Aufnahmen für Geräusche (alle CC0), einzeln aufgeführt in `assets/SOUNDS.md`
 - [three.js](https://threejs.org/) r128 (MIT), [fflate](https://github.com/101arrowz/fflate) (MIT), Lizenzen in `lib/`
 - Schriften Bungee und Chakra Petch (OFL), Lizenzen in `fonts/`
