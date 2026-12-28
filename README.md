@@ -97,6 +97,13 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Neu: Supersportwagen, Fluchtauto, Polizeiwagen, Monster-Truck und der Verkehr in der Stadt
 - Räder der Supersportwagen drehen sich jetzt passend zur Geschwindigkeit
 
+## Neue Motorräder, Flugzeuge, Boote und Sonderfahrzeuge
+
+- Neu modelliert: Motorräder, Flugzeuge, Hubschrauber, Boote, Jetski, Yacht, U-Boote, Raumschiffe, Busse, Jeeps, Buggys, Quad, Kart, Tuk-Tuk, Schneemobil, Mond-Rover, Titanic, Schwebeautos und alle Freizeitpark-Fahrzeuge
+- Fahrer sitzen richtig und halten Lenker, Paddel oder Lanze in den Händen
+- Tiere neu: Drache mit Flughaut, Ritterpferd mit Decke und Sattel, Nilpferd-Fähre
+- Nur teilweise geändert: Autoscooter (neuer Fahrer) und Piratenschiff (neuer Rumpf); der Rentierschlitten ist wie vorher
+
 ## Bedienung
 
 - Menü mit vier Bereichen: Start, Strecken (nach Gruppen), Fahrzeuge, Optionen; eigenes Layout für das Querformat
