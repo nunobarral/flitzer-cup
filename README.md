@@ -90,6 +90,13 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Stadion, Bank, Gefängnis, Garage, Tankstelle und Autos der freien Stadt überarbeitet
 - Die Stufen unter Einstellungen → Grafik schalten Details ab, wenn es ruckelt
 
+## Neue Autos
+
+- Alle Autos neu modelliert: ausgeschnittene Radkästen, Kabine mit Säulen und Scheiben, Türfugen, Spiegel, Scheinwerfer, Rückleuchten, Auspuff
+- Speichenfelgen mit Bremssätteln und Reifen mit Profil, auch für die anderen Fahrzeuge mit Rädern
+- Neu: Supersportwagen, Fluchtauto, Polizeiwagen, Monster-Truck und der Verkehr in der Stadt
+- Räder der Supersportwagen drehen sich jetzt passend zur Geschwindigkeit
+
 ## Fremde Bestandteile
 
 - Menschen und Bewegungen: [Quaternius](https://quaternius.com) (CC0)
