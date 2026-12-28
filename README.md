@@ -97,6 +97,13 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Neu: Supersportwagen, Fluchtauto, Polizeiwagen, Monster-Truck und der Verkehr in der Stadt
 - Räder der Supersportwagen drehen sich jetzt passend zur Geschwindigkeit
 
+## Bedienung
+
+- Menü mit vier Bereichen: Start, Strecken (nach Gruppen), Fahrzeuge, Optionen; eigenes Layout für das Querformat
+- Die Zurück-Taste des Handys führt durch das Spiel zurück, statt es zu schließen
+- Freie Stadt: Karte antippen (Taste K), Ziel wählen, dem Pfeil und der Linie auf der kleinen Karte folgen
+- Ladebildschirm beim Start und beim Wechsel der Strecke
+
 ## Fremde Bestandteile
 
 - Menschen und Bewegungen: [Quaternius](https://quaternius.com) (CC0)
