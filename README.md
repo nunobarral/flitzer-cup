@@ -1,6 +1,6 @@
 # Flitzer-Cup 🏎️
 
-Ein 3D-Rennspiel für den Browser – mit 44 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 45 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -47,6 +47,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | | | 42 | Rallye Vier Jahreszeiten (4 Etappen, Beifahrer, Nacht, Schnee) |
 | | | 43 | Wilder Westen (Pferd, Postkutsche, Goldlore, Dampflok) |
 | | | 44 | Reise durch den Körper (Mini-U-Boot, Pusteblume, Nussschale, Gedankenblitz) |
+| | | 45 | Der Riesen-Flipper (Kugel-Autos, Looping, Pilze, Kosmo-Kater, Maschinenkeller) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
@@ -189,6 +190,14 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - **Freie Stadt**: Der Hubschrauber landet auf Hochhäusern (39 Dächer mit Landeplatz, auf der Karte mit H markiert). Aussteigen, mit dem Glasaufzug nach unten auf die Straße und später wieder nach oben; von anderen Dächern bis 122 Meter bringt dich eine Fensterputzer-Gondel hinunter
 - Rund 4.000 neue Straßenmöbel, Dampf aus Gullys, bewegte Reklame und Neonschilder
 - **Lissabon**: Gehwege mit Wellenpflaster, Girlanden und Wäscheleinen über den Gassen, Schirmhimmel, Cafés, Kioske, Sardinengrills, ein Aussichtspunkt mit Fado und zwei Straßenbahnen am Fluss
+
+## Der Riesen-Flipper
+
+- Kugel-Autos in einem haushohen Flipperautomaten: Chromkugel, Discokugel, Glasmurmel und Feuerkugel
+- Die Feder schießt dich auf die Bahn, Pilze werfen dich weg (100 Punkte), Flipperhebel schleudern dich auf die Rampe und ins Maul des Kosmo-Katers
+- Echter Looping: Das Auto fährt kopfüber, die Kamera dreht sich mit
+- Buchstaben K-A-T-E-R einsammeln und dann in den Kater fahren: Jackpot mit 10.000 Punkten
+- Multiball mit rollenden Stahlkugeln, Klappziele, Drehscheibe, Hammer-Spulen im Maschinenkeller; die Punkte stehen auf der großen Leuchtanzeige, der Rekord wird gespeichert
 
 ## Bedienung
 
