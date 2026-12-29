@@ -1,6 +1,6 @@
 # Flitzer-Cup 🏎️
 
-Ein 3D-Rennspiel für den Browser – mit 45 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 46 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -48,6 +48,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | | | 43 | Wilder Westen (Pferd, Postkutsche, Goldlore, Dampflok) |
 | | | 44 | Reise durch den Körper (Mini-U-Boot, Pusteblume, Nussschale, Gedankenblitz) |
 | | | 45 | Der Riesen-Flipper (Kugel-Autos, Looping, Pilze, Kosmo-Kater, Maschinenkeller) |
+| | | 46 | Die Kopfüber-Stadt (Wände hochfahren, Deckenstadt, Treppenhaus, Spiegelwelt) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
@@ -198,6 +199,14 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Echter Looping: Das Auto fährt kopfüber, die Kamera dreht sich mit
 - Buchstaben K-A-T-E-R einsammeln und dann in den Kater fahren: Jackpot mit 10.000 Punkten
 - Multiball mit rollenden Stahlkugeln, Klappziele, Drehscheibe, Hammer-Spulen im Maschinenkeller; die Punkte stehen auf der großen Leuchtanzeige, der Rekord wird gespeichert
+
+## Die Kopfüber-Stadt
+
+- Die Straße klappt sich hoch: erst an der Hauswand senkrecht nach oben, dann kopfüber durch die Deckenstadt – der Startplatz hängt dabei über dir
+- Ganze Häuserblocks klappen neben der Straße hoch wie die Seiten eines Buches
+- Korkenzieher zwischen schwebenden Sofas und Regenschirmen, danach ein Treppenhaus ohne Oben und Unten, in dem auf allen Wänden Leute laufen
+- Durch den Spiegel in die Nachtstadt: Häuser hängen von oben herab, Schiebehäuser lassen nur eine wandernde Lücke, dann senkrecht eine Fassade hinunter und durch leuchtende Ringe
+- Vier Schwerkraft-Autos: Wende-Flitzer, Magnet-Taxi, Kreisel-Mobil und Saugnapf-Käfer
 
 ## Bedienung
 
