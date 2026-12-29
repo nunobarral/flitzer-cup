@@ -39,7 +39,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | 15 | Berlin | 34 | Neon-Stadt 2099 |
 | 16 | Forschungslabor | 35 | Titanic gegen Tsunami |
 | 17 | Tiefsee | 36 | Autoscooter-Kirmes |
-| 18 | London | 37 | Monster-Truck-Show |
+| 18 | London | 37 | Monster-Truck-Show (Tricks in der Luft, Feuerring, Stadion bei Nacht) |
 | 19 | Amphibien-Küste | 38 | Wolkenkratzer-Flug (Hubschrauber) |
 | | | 39 | Supercar-Küstenrennen (Sportwagen, Truck-Sprung, Brücken) |
 | | | 40 | Die große Flucht (Polizei-Verfolgung, Yacht, Glasaufzug, Hubschrauber) |
@@ -81,6 +81,15 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Lenken und BREMSE zusammen wirkt wie eine Handbremse
 - Schäden machen das Auto langsamer. Vor dem Servicezelt erscheint der Knopf SERVICE (Taste B oder Enter)
 - Sechs Rallyeauto-Bauarten; der Lack wird unterwegs schmutzig
+
+## Monster-Truck-Show
+
+- Acht Trucks mit eigener Form: Donner-Pickup, Blitz-Muscle, Hammerhai, Kroko-Knacker, Tricera-Truck, Feuerwehr, Eiswagen und Aufzieh-Käfer
+- Jedes Rad federt einzeln und folgt dem Boden, die Hinterräder lenken mit, die Karosserie wippt nach der Landung
+- Tricks: in der Luft Links oder Rechts für die Schraube, Bremse für den Rückwärtssalto; mehrere Tricks in einem Sprung zählen als Kombi
+- Show-Punkte für Tricks, Flugzeit, zermalmte Autos und den Feuerring; ist die Applaus-Anzeige voll, gibt es Turbo, am Ende urteilt die Jury
+- Stadion mit Tribünen, Hügelland, Schlammgrube, Steinbruch, Schrottplatz mit Abrissbirne und Schrott-Dino, Mega-Rampe
+- Die erste Runde beginnt bei Tag, die zweite läuft bei Nacht unter Flutlicht
 
 ## Wilder Westen
 
