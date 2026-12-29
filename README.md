@@ -1,6 +1,6 @@
 # Flitzer-Cup 🏎️
 
-Ein 3D-Rennspiel für den Browser – mit 49 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 50 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -52,6 +52,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | | | 47 | Retro-Videospiel (1982, 1991, 1997, heute; Münzen, Game-Over-Schlucht, Mega-Bug) |
 | | | 48 | Die Süßigkeiten-Fabrik (Laufbänder, Stanzen, Riesentorte, Zuckerwatte-Wolken, Schokoladenfluss) |
 | | | 49 | Geheimnis der Pyramide (Fallen, Schatzkammer, Steinkugel, Mumien, verborgener Fluss, Sandsturm) |
+| | | 50 | Der Insekten-Garten (Regentropfen, Ameisenhügel, Bienenstock, Blumenwiese, Froschteich, Gemüsebeet) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
@@ -233,6 +234,14 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Mumien in der Gruft (mit Turbo lassen sie sich umwerfen), Sprung über den Abgrund, Bootsfahrt auf dem unterirdischen Fluss mit Krokodilen, hinaus auf den Nil, durch ein Dorf mit Kamelen und durch einen Sandsturm
 - Schätze sammeln und die sechs goldenen Tafeln P-H-A-R-A-O finden
 - Eigene Fahrzeuge (Streitwagen mit zwei Pferden, Renn-Kamel, Goldlöwe, Riesen-Skarabäus) und vier Nilboote, eigene Musik
+
+## Der Insekten-Garten
+
+- So klein wie ein Käfer: über den Gartenweg unter dem Gartenschlauch hindurch in den Regen, wo jeder Tropfen wie eine Bombe einschlägt (die Ringe am Boden zeigen, wo)
+- Durch den Ameisenhügel mit Gegenverkehr, dann wachsen Flügel: an Sonnenblumen vorbei hinauf in den Bienenstock mit Wachswänden, tropfendem Honig und einer Königin
+- Über die Blumenwiese durch Blütenringe (Turbo) an Spinnennetzen vorbei, über den Froschteich mit langen Zungen, durch das Gemüsebeet mit Maulwürfen und Gießkanne – und dann kommt der Rasenmäher
+- Nektar sammeln: Ist die Anzeige voll, gibt es den Nektar-Turbo
+- Eigene Fahrzeuge (Hirschkäfer, Marienkäfer, Ameise, Grashüpfer) und Flieger (Biene, Hummel, Schmetterling, Libelle), eigene Musik
 
 ## Bedienung
 
