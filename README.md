@@ -1,6 +1,6 @@
 # Flitzer-Cup 🏎️
 
-Ein 3D-Rennspiel für den Browser – mit 47 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 48 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -50,6 +50,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | | | 45 | Der Riesen-Flipper (Kugel-Autos, Looping, Pilze, Kosmo-Kater, Maschinenkeller) |
 | | | 46 | Die Kopfüber-Stadt (Wände hochfahren, Deckenstadt, Treppenhaus, Spiegelwelt) |
 | | | 47 | Retro-Videospiel (1982, 1991, 1997, heute; Münzen, Game-Over-Schlucht, Mega-Bug) |
+| | | 48 | Die Süßigkeiten-Fabrik (Laufbänder, Stanzen, Riesentorte, Zuckerwatte-Wolken, Schokoladenfluss) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
@@ -215,6 +216,14 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Auch das Auto wächst mit: aus Klötzchen wird Schritt für Schritt ein Wagen von heute (Neon-Keil, Raketen-Flitzer, Blasen-Mobil, Pixel-Pickup)
 - Münzen sammeln (alle 25 gibt es einen Turbo), Käfer und Schleime mit Turbo oder im Sprung platt fahren, über die Game-Over-Schlucht springen
 - Endgegner Mega-Bug: dreimal über die roten Laser-Knöpfe fahren, dann durch den Bildschirm zurück in den Keller
+
+## Die Süßigkeiten-Fabrik
+
+- Über den Schokoladenweg in die Fabrikhalle: grüne Laufbänder schieben an, rote bremsen, Stanzen drücken das Auto kurz platt wie einen Keks, Zuckerguss-Düsen kleckern auf die Scheibe
+- In Spiralen die Riesentorte hinauf, mit Anlauf auf die Zuckerwatte-Wolken unter Regenbögen, dann im Boot über den Schokoladenfluss mit riesigen Schneebesen und Wasserfall aus Schokolade
+- Zum Schluss durch den Packtunnel mit Stempeln, wo aus dem Boot wieder ein Auto wird
+- Bonbons sammeln: Ist die Anzeige voll, gibt es den Zuckerrausch mit Turbo
+- Eigene Fahrzeuge (Donut-Flitzer, Bonbon-Kugel, Eistüten-Rakete, Lebkuchen-Mobil) und vier Boote, eigene Musik
 
 ## Bedienung
 
