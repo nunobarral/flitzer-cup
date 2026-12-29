@@ -1,6 +1,6 @@
 # Flitzer-Cup 🏎️
 
-Ein 3D-Rennspiel für den Browser – mit 41 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 42 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -44,6 +44,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | | | 39 | Supercar-Küstenrennen (Sportwagen, Truck-Sprung, Brücken) |
 | | | 40 | Die große Flucht (Polizei-Verfolgung, Yacht, Glasaufzug, Hubschrauber) |
 | | | 41 | Stockcar-Oval (16 Wagen, Steilkurven, Windschatten, Boxenstopp) |
+| | | 42 | Rallye Vier Jahreszeiten (4 Etappen, Beifahrer, Nacht, Schnee) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
@@ -70,6 +71,15 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 
 - **Android (Chrome):** im Menü auf „Als App aufs Handy“ tippen oder ⋮ → „App installieren“
 - **iPhone (Safari):** Teilen → „Zum Home-Bildschirm“
+
+## Rallye Vier Jahreszeiten
+
+- Eine lange Runde mit vier Etappen: Frühling (Schotter, Dorf, Bachfurt), Sommer (Staub, dann Gewitter und Schlamm), Herbst (Dämmerung und Nacht im Scheinwerferlicht) und Winter (Schnee, Eis, Haarnadeln)
+- Gefahren wird gegen die Uhr: Die Gegner starten im Abstand von gut drei Sekunden vor dir. Es zählt die Zeit, nicht wer zuerst im Ziel ist
+- Der Beifahrer sagt Kurven, Kuppen, Furten und Eis an, als Bild und mit der Sprachausgabe des Geräts (im Menü abschaltbar). 1 ist die engste Kurve, 6 die schnellste
+- Lenken und BREMSE zusammen wirkt wie eine Handbremse
+- Schäden machen das Auto langsamer. Vor dem Servicezelt erscheint der Knopf SERVICE (Taste B oder Enter)
+- Sechs Rallyeauto-Bauarten; der Lack wird unterwegs schmutzig
 
 ## Grand Prix
 
