@@ -1,6 +1,6 @@
 # Flitzer-Cup 🏎️
 
-Ein 3D-Rennspiel für den Browser – mit 48 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 49 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -51,6 +51,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | | | 46 | Die Kopfüber-Stadt (Wände hochfahren, Deckenstadt, Treppenhaus, Spiegelwelt) |
 | | | 47 | Retro-Videospiel (1982, 1991, 1997, heute; Münzen, Game-Over-Schlucht, Mega-Bug) |
 | | | 48 | Die Süßigkeiten-Fabrik (Laufbänder, Stanzen, Riesentorte, Zuckerwatte-Wolken, Schokoladenfluss) |
+| | | 49 | Geheimnis der Pyramide (Fallen, Schatzkammer, Steinkugel, Mumien, verborgener Fluss, Sandsturm) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
@@ -224,6 +225,14 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Zum Schluss durch den Packtunnel mit Stempeln, wo aus dem Boot wieder ein Auto wird
 - Bonbons sammeln: Ist die Anzeige voll, gibt es den Zuckerrausch mit Turbo
 - Eigene Fahrzeuge (Donut-Flitzer, Bonbon-Kugel, Eistüten-Rakete, Lebkuchen-Mobil) und vier Boote, eigene Musik
+
+## Geheimnis der Pyramide
+
+- Durch die Allee der Sphinxe die Rampe hinauf in die große Pyramide: Pfeilfallen, Spitzen im Boden, Fallsteine und schwingende Klingen
+- In der Schatzkammer warten Gold und eine riesige Maske – dann rollt eine Steinkugel hinterher, zu sehen im Rückspiegel; wer zu langsam ist, wird überrollt
+- Mumien in der Gruft (mit Turbo lassen sie sich umwerfen), Sprung über den Abgrund, Bootsfahrt auf dem unterirdischen Fluss mit Krokodilen, hinaus auf den Nil, durch ein Dorf mit Kamelen und durch einen Sandsturm
+- Schätze sammeln und die sechs goldenen Tafeln P-H-A-R-A-O finden
+- Eigene Fahrzeuge (Streitwagen mit zwei Pferden, Renn-Kamel, Goldlöwe, Riesen-Skarabäus) und vier Nilboote, eigene Musik
 
 ## Bedienung
 
