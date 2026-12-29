@@ -1,6 +1,6 @@
 # Flitzer-Cup 🏎️
 
-Ein 3D-Rennspiel für den Browser – mit 43 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 44 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -46,6 +46,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | | | 41 | Stockcar-Oval (16 Wagen, Steilkurven, Windschatten, Boxenstopp) |
 | | | 42 | Rallye Vier Jahreszeiten (4 Etappen, Beifahrer, Nacht, Schnee) |
 | | | 43 | Wilder Westen (Pferd, Postkutsche, Goldlore, Dampflok) |
+| | | 44 | Reise durch den Körper (Mini-U-Boot, Pusteblume, Nussschale, Gedankenblitz) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
@@ -90,6 +91,14 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Show-Punkte für Tricks, Flugzeit, zermalmte Autos und den Feuerring; ist die Applaus-Anzeige voll, gibt es Turbo, am Ende urteilt die Jury
 - Stadion mit Tribünen, Hügelland, Schlammgrube, Steinbruch, Schrottplatz mit Abrissbirne und Schrott-Dino, Mega-Rampe
 - Die erste Runde beginnt bei Tag, die zweite läuft bei Nacht unter Flutlicht
+
+## Reise durch den Körper
+
+- Geschrumpft auf Ameisengröße: über die Zunge, durch Adern und Herz, Lunge, Magen, Gehirn und Nase und über die Bettdecke zurück in den Mund
+- Jeder Herzschlag schiebt an; geschlossene Herzklappen und weiße Blutkörperchen bremsen
+- Pollen in der Lunge, Säure-Fontänen im Magen, Blitze zwischen den Nervenzellen, zwölf Vitamine zum Sammeln
+- Der Magen rülpst einen hinaus, die Nase niest einen quer durchs Kinderzimmer
+- Vier U-Boote: Pillen-Kapsel, Klassik-U-Boot, Kugelfisch und Taucherkugel
 
 ## Wilder Westen
 
