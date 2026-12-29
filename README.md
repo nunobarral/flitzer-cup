@@ -32,7 +32,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | 8 | Tiefkühltruhe | 27 | Zoo-Safari |
 | 9 | Venedig | 28 | Wasserpark |
 | 10 | Piratenbucht | 29 | Freizeitpark |
-| 11 | Grand Prix | 30 | Schulweg |
+| 11 | Grand Prix (Boxenstopp, 3 Reifensorten, Klappflügel, Tunnel und Hafen) | 30 | Schulweg |
 | 12 | Luftrennen | 31 | Titanic 1912 |
 | 13 | Bausteinstadt | 32 | Tsunami |
 | 14 | Weltraum | 33 | Mittelalter |
@@ -70,6 +70,16 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 
 - **Android (Chrome):** im Menü auf „Als App aufs Handy“ tippen oder ⋮ → „App installieren“
 - **iPhone (Safari):** Teilen → „Zum Home-Bildschirm“
+
+## Grand Prix
+
+- Neue Strecke, 4 Runden: Zielgerade mit Boxengasse, Waldkurven, Haarnadel, Tunnel und Hafen; mit Kiesbetten, Randsteinen, Tribünen und Startampel
+- 6, 8 oder 10 Formelwagen in sechs Bauarten, jeder mit eigener Lackierung
+- Drei Reifensorten: Weich ist schnell und hält kurz, Hart ist langsamer und hält lange. Keine hält bis ins Ziel, jeder muss einmal in die Box
+- Boxenstopp: Knopf BOX (Taste B oder Enter), Reifen wählen (W, M, H oder Tasten 1 bis 3), die Boxengasse fährt der Autopilot. Bei Grün auf LOS! tippen; wer zu früh tippt, wartet länger
+- Klappflügel: Ab Runde 2 öffnet er sich auf zwei Geraden von selbst, wenn du dicht hinter einem Wagen fährst
+- Harte Treffer können den Frontflügel abreißen; einen neuen gibt es in der Box
+- Teams, Lackierungen, Werbung und Musik sind erfunden
 
 ## Stockcar-Oval
 
