@@ -118,6 +118,15 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Tiere neu: Drache mit Flughaut, Ritterpferd mit Decke und Sattel, Nilpferd-Fähre
 - Nur teilweise geändert: Autoscooter (neuer Fahrer) und Piratenschiff (neuer Rumpf); der Rentierschlitten ist wie vorher
 
+## Eigene Fahrzeuge auf jeder Strecke
+
+- Das Menü zeigt für jede Strecke die Fahrzeuge, die dort wirklich starten: eigenes Bild, eigener Name und eigene Beschreibung; die Namen stehen auch im Ergebnis
+- 69 neue Modelle: 21 Fahrzeugarten haben jetzt je vier bis sieben verschiedene Formen, zum Beispiel Rennmaschine, Chopper, Enduro und Motorroller oder Zebra, Tiger, Elefant, Giraffe und Leopard
+- Die Gegner fahren ebenfalls verschiedene Modelle; Tempo, Antritt und Haftung hängen wie bisher nur vom gewählten Platz in der Liste ab
+- Auf der Flucht fährt dein eigenes Auto mit der Beute auf dem Dach
+- Die Kamera im Menü schwenkt vor dem Fahrzeug über die freie Straße
+- Die Bilder liegen in `assets/veh/` (je ein Blatt mit zwölf Bildern) und werden erst geladen, wenn sie gebraucht werden
+
 ## Alle Strecken überarbeitet
 
 - Tisch-Strecken: rund 95 neu modellierte Gegenstände, dazu Räume im Hintergrund (Küche, Werkstatt, Kinderzimmer, Labor)
