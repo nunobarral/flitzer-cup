@@ -1,6 +1,6 @@
 # Flitzer-Cup 🏎️
 
-Ein 3D-Rennspiel für den Browser – mit 42 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 43 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -45,6 +45,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | | | 40 | Die große Flucht (Polizei-Verfolgung, Yacht, Glasaufzug, Hubschrauber) |
 | | | 41 | Stockcar-Oval (16 Wagen, Steilkurven, Windschatten, Boxenstopp) |
 | | | 42 | Rallye Vier Jahreszeiten (4 Etappen, Beifahrer, Nacht, Schnee) |
+| | | 43 | Wilder Westen (Pferd, Postkutsche, Goldlore, Dampflok) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
@@ -80,6 +81,14 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Lenken und BREMSE zusammen wirkt wie eine Handbremse
 - Schäden machen das Auto langsamer. Vor dem Servicezelt erscheint der Knopf SERVICE (Taste B oder Enter)
 - Sechs Rallyeauto-Bauarten; der Lack wird unterwegs schmutzig
+
+## Wilder Westen
+
+- Goldraub in Staubhausen: zu Pferd über die Prärie, mit der Postkutsche durch den roten Canyon, in der Lore durch die Goldmine, mit der Dampflok über das Viadukt und im Abendrot zurück in die Stadt
+- Die Banditen sprengen die Holzbrücke, wenn man auf sie zufährt; dahinter stürzen die Bretter hinter dem eigenen Wagen in die Schlucht
+- Auf den Gleisen hält sich das Fahrzeug von selbst auf einer der drei Spuren; links oder rechts wechselt die Spur
+- Der Banditenzug fährt nebenher und wirft Fässer; dazu Steinschlag im Canyon, ein Sprung über Lava und zwölf Goldsäcke
+- Reittiere: Mustang, Schecke, Esel und Bison
 
 ## Grand Prix
 
