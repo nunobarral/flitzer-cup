@@ -27,7 +27,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | 3 | Schreibtisch | 22 | Weltreise |
 | 4 | Billardtisch | 23 | Vulkan-Expedition |
 | 5 | Sandkasten | 24 | Weltraum-Reise |
-| 6 | Werkbank | 25 | Jurassic Park |
+| 6 | Werkbank | 25 | Dino-Park (Mosasaurus-Show, Voliere, Gewitter beim T-Rex) |
 | 7 | Spielteppich | 26 | Nordpol-Express |
 | 8 | Tiefkühltruhe | 27 | Zoo-Safari |
 | 9 | Venedig | 28 | Wasserpark |
@@ -182,6 +182,13 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Gras, Blumen, Büsche und Steine an den Streckenrändern, Korallen und Seegras unter Wasser, neue Wolken und Eisberge
 - Neue Tunnel, Brücken, Sprungrampen, Leitplanken, Laternen, Bojen, Ringe und Starttore
 - Behoben: Häuser in Lissabon mit nur einer Wand, Wolken in der Tiefsee, Berliner Bär ohne Kopf, Fenster der Weihnachtsfabrik
+
+## Dino-Park, Freie Stadt und Lissabon neu
+
+- **Dino-Park** (früher „Jurassic Park“): Mosasaurus-Show in der Lagune – ein 40 Meter langer Mosasaurus springt neben den Schlauchbooten nach dem Köder; dazu Riesenbäume, ein hohler Baumstamm zum Durchfahren, eine Flugsaurier-Voliere und Regen mit Blitzen beim T-Rex
+- **Freie Stadt**: Der Hubschrauber landet auf Hochhäusern (39 Dächer mit Landeplatz, auf der Karte mit H markiert). Aussteigen, mit dem Glasaufzug nach unten auf die Straße und später wieder nach oben; von anderen Dächern bis 122 Meter bringt dich eine Fensterputzer-Gondel hinunter
+- Rund 4.000 neue Straßenmöbel, Dampf aus Gullys, bewegte Reklame und Neonschilder
+- **Lissabon**: Gehwege mit Wellenpflaster, Girlanden und Wäscheleinen über den Gassen, Schirmhimmel, Cafés, Kioske, Sardinengrills, ein Aussichtspunkt mit Fado und zwei Straßenbahnen am Fluss
 
 ## Bedienung
 
