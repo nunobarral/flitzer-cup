@@ -1,6 +1,6 @@
 # Flitzer-Cup 🏎️
 
-Ein 3D-Rennspiel für den Browser – mit 50 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 51 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -53,6 +53,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 | | | 48 | Die Süßigkeiten-Fabrik (Laufbänder, Stanzen, Riesentorte, Zuckerwatte-Wolken, Schokoladenfluss) |
 | | | 49 | Geheimnis der Pyramide (Fallen, Schatzkammer, Steinkugel, Mumien, verborgener Fluss, Sandsturm) |
 | | | 50 | Der Insekten-Garten (Regentropfen, Ameisenhügel, Bienenstock, Blumenwiese, Froschteich, Gemüsebeet) |
+| | | 51 | Feuerwehr-Großeinsatz (Rettungsgasse, Drehleiter, brennende Lagerhalle, Löschflugzeug, Waldbrand) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
@@ -242,6 +243,14 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Über die Blumenwiese durch Blütenringe (Turbo) an Spinnennetzen vorbei, über den Froschteich mit langen Zungen, durch das Gemüsebeet mit Maulwürfen und Gießkanne – und dann kommt der Rasenmäher
 - Nektar sammeln: Ist die Anzeige voll, gibt es den Nektar-Turbo
 - Eigene Fahrzeuge (Hirschkäfer, Marienkäfer, Ameise, Grashüpfer) und Flieger (Biene, Hummel, Schmetterling, Libelle), eigene Musik
+
+## Feuerwehr-Großeinsatz
+
+- Mit Blaulicht und Martinshorn von der Feuerwache los: Die Autos bilden eine Rettungsgasse, der Wasserwerfer zielt von allein auf das nächste Feuer; an blauen Hydranten-Feldern wird der Tank wieder voll
+- An den brennenden Hochhäusern fährt die Drehleiter aus: im Rettungskorb nah an die Balkone heran und Menschen retten, ohne in die Stichflammen zu geraten
+- Durch die brennende Lagerhalle mit herabfallenden Balken und explodierenden Fässern, dann Sprung über den Kanal
+- Im Löschflugzeug tief über den See, um Wasser zu tanken, und über den brennenden Wald, wo das Wasser auf die Flammen fällt
+- Eigene Fahrzeuge (Löschzug, Drehleiter-Wagen, Einsatz-Pickup, Feuerwehr-Oldtimer) und vier Flugzeuge, eigene Musik
 
 ## Bedienung
 
