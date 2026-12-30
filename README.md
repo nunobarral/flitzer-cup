@@ -199,6 +199,14 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - **Freie Stadt, aufgeräumt**: keine Bäume, Laternen oder Büsche mehr auf der Fahrbahn; freie Blöcke sind jetzt Parks, Spielplätze, Sportplätze, Märkte und Gärten. Knöpfe und Hinweise lassen das Fahrzeug frei
 - Rund 4.000 neue Straßenmöbel, Dampf aus Gullys, bewegte Reklame und Neonschilder
 - **Lissabon**: Gehwege mit Wellenpflaster, Girlanden und Wäscheleinen über den Gassen, Schirmhimmel, Cafés, Kioske, Sardinengrills, ein Aussichtspunkt mit Fado und zwei Straßenbahnen am Fluss
+- **Lissabon, Parque das Nações**: Die Strecke führt jetzt durch das Oceanário – ein Glastunnel mitten durch das große Becken mit Haien, Rochen, Schildkröten und Fischschwärmen, dazu Quallen und Seeotter. Draußen stehen der portugiesische Pavillon mit dem Betonsegel, der Bahnhof Oriente, der Turm und die Brücke Vasco da Gama und die Seilbahn
+
+## Venedig, komplett neu
+
+- Neue Strecke mit dem Boot: Canal Grande mit Accademia-, Rialto- und Scalzi-Brücke, der schmale Kanal von Cannaregio, die offene Lagune mit zwei Sprungschanzen, das Arsenal, unter der Seufzerbrücke hindurch und bei Hochwasser über den Markusplatz
+- Bekannte Bauten: Markusdom mit Goldmosaiken, Campanile, Uhrturm mit Glockenschlägern, Dogenpalast, Santa Maria della Salute, Punta della Dogana, San Giorgio Maggiore, Ca' d'Oro, Fischmarkt, Bahnhof und die Friedhofsinsel San Michele
+- Acht Arten von Palästen und Häusern mit Balkonen, Fensterläden, Schornsteinen und Dachterrassen
+- Gondeln, Wassertaxis und Vaporetti fahren mit, Tauben fliegen auf, Wäsche hängt über den Kanälen
 
 ## Der Riesen-Flipper
 
