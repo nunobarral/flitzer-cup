@@ -15,7 +15,7 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
 - **Rennen** gegen 3 bis 9 Computer-Gegner
 - **Freies Fahren** allein, mit Rundenzeiten
 - Auf der **Autoscooter-Kirmes**: Punktejagd (3 Minuten) oder endlos rammen
-- In **Die große Flucht**: als Dieb vor der Polizei fliehen – „Flucht“ (das Versteck erreichen, 3 Versuche), „Endlos“ (so weit wie möglich) oder „Freie Stadt“ (ohne feste Route überall hinfahren, mit Yacht, Aufzügen und Hubschrauber 40 Beutesäcke sammeln – mit oder ohne Polizei; wer dreimal geschnappt wird, ist verhaftet). Die Stadt hat Läden, Ampeln, Fußgänger, Verkehr und Wahrzeichen wie Riesenrad, Fernsehturm, Stadion, Kirche, Tankstelle und Brunnenplatz.
+- In **Die große Flucht**: als Dieb vor der Polizei fliehen – „Flucht“ (das Versteck erreichen, 3 Versuche), „Endlos“ (so weit wie möglich) oder „Freie Stadt“ (ohne feste Route überall hinfahren, mit Yacht, Aufzügen und Hubschrauber 43 Beutesäcke sammeln – mit oder ohne Polizei; wer dreimal geschnappt wird, ist verhaftet). Die Stadt hat Läden, Ampeln, Fußgänger, Verkehr und Wahrzeichen wie Riesenrad, Fernsehturm, Stadion, Kirche, Tankstelle und Brunnenplatz.
 - In der Freien Stadt gibt es außerdem Geld: Banküberfall (+5.000 €, löst Alarm aus), eine Garage (umlackieren, reparieren, tunen), Paket-Aufträge auf Zeit, Stunt-Rampen, Turbo-Felder und Herzen für neue Versuche.
 
 ## Die Strecken
@@ -194,6 +194,7 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 
 - **Dino-Park** (früher „Jurassic Park“): Mosasaurus-Show in der Lagune – ein 40 Meter langer Mosasaurus springt neben den Schlauchbooten nach dem Köder; dazu Riesenbäume, ein hohler Baumstamm zum Durchfahren, eine Flugsaurier-Voliere und Regen mit Blitzen beim T-Rex
 - **Freie Stadt**: Der Hubschrauber landet auf Hochhäusern (39 Dächer mit Landeplatz, auf der Karte mit H markiert). Aussteigen, mit dem Glasaufzug nach unten auf die Straße und später wieder nach oben; von anderen Dächern bis 122 Meter bringt dich eine Fensterputzer-Gondel hinunter
+- **Freie Stadt, Ausbau**: neue Hochhäuser (rund, verdreht, mit Balkonen, Himmelsgärten und schrägen Dächern) mit echten Räumen hinter den Fenstern, Parkplätze mit Schranken, Bäumen und Ladesäulen, drei Parkhäuser mit Spiralrampe bis aufs Dach und Sprung über die Straße, elf verschiedene Automodelle; der Verkehr biegt ab, blinkt, bremst und hält an den Ampeln
 - Rund 4.000 neue Straßenmöbel, Dampf aus Gullys, bewegte Reklame und Neonschilder
 - **Lissabon**: Gehwege mit Wellenpflaster, Girlanden und Wäscheleinen über den Gassen, Schirmhimmel, Cafés, Kioske, Sardinengrills, ein Aussichtspunkt mit Fado und zwei Straßenbahnen am Fluss
 
