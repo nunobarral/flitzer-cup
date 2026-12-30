@@ -1,7 +1,9 @@
-# Flitzer-Cup 🏎️
+# Vroomverse
+
+<img src="icons/logo.png" alt="Vroomverse" width="520">
 
 Ein 3D-Rennspiel für den Browser – mit 51 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
-Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation.
+Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation. Bis Dezember 2026 hieß das Spiel „Flitzer-Cup“.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
 
@@ -200,6 +202,14 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Rund 4.000 neue Straßenmöbel, Dampf aus Gullys, bewegte Reklame und Neonschilder
 - **Lissabon**: Gehwege mit Wellenpflaster, Girlanden und Wäscheleinen über den Gassen, Schirmhimmel, Cafés, Kioske, Sardinengrills, ein Aussichtspunkt mit Fado und zwei Straßenbahnen am Fluss
 - **Lissabon, Parque das Nações**: Die Strecke führt jetzt durch das Oceanário – ein Glastunnel mitten durch das große Becken mit Haien, Rochen, Schildkröten und Fischschwärmen, dazu Quallen und Seeotter. Draußen stehen der portugiesische Pavillon mit dem Betonsegel, der Bahnhof Oriente, der Turm und die Brücke Vasco da Gama und die Seilbahn
+
+## Flitzer-Arena (Stadion der freien Stadt)
+
+- Neu gebaut: leuchtende Fassade aus Luftkissen, Glashalle mit Fanshop und Kassen, Membrandach mit Flutlicht, Logen, zwei Videowände, Trainerbänke, Kameras und eine Seilkamera
+- Tausende Fans springen, machen die Welle, schwenken Fahnen und zeigen mit bunten Karten eine Choreografie
+- **Spiel starten**: zwei Minuten Fußball, vier gegen vier mit Torhütern und Schiedsrichter. Der Ball klebt am Fuß, mit SCHIESSEN und PASSEN wird gespielt, für den Sieg gibt es den Pokal und Geld
+- **Elfmeter**: fünf Schüsse, der Ring zeigt, wohin der Ball fliegt
+- Von der Tribüne aus schaut man den Spielern beim Spiel zu
 
 ## Venedig, komplett neu
 

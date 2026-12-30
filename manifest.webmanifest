@@ -1,7 +1,7 @@
 {
  "id": "./",
- "name": "Flitzer-Cup",
- "short_name": "Flitzer-Cup",
+ "name": "Vroomverse",
+ "short_name": "Vroomverse",
  "description": "3D-Rennspiel mit 51 Strecken, Polizei-Verfolgung und freier Stadt.",
  "lang": "de",
  "start_url": "./",
@@ -12,7 +12,7 @@
   "standalone"
  ],
  "orientation": "any",
- "background_color": "#2a1d14",
+ "background_color": "#1b2482",
  "theme_color": "#2a1d14",
  "categories": [
   "games"
