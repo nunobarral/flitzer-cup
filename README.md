@@ -93,6 +93,7 @@ Eigene Strecken durch berühmte Städte. Jede Stadt hat ihre Bauwerke, Häuser, 
 - Motoren und die meisten Geräusche werden im Browser berechnet (Web Audio); dazu kommen 46 kurze freie Aufnahmen (Reifen, Blech, Glas, Wasser, Publikum, Tiere) in `assets/sfx.bin.gz`
 - Jede Fahrzeugart hat ihren eigenen Motor mit Gängen und Last, Gegner und Polizei hört man von links und rechts, die Musik wird in der letzten Runde und bei der Verfolgung dichter
 - Lautstärke für Musik und Effekte einzeln einstellbar (Optionen und Pause)
+- Tempo: Ecken werden nur einmal gespeichert, ferne Teile der großen Karten entstehen erst in der Nähe, gezeichnet wird nur, was die Kamera sieht, und alle Grafikprogramme stehen vor dem Start bereit. Die Automatik senkt zuerst die Auflösung und danach die Grafikstufe, wenn das Bild unter etwa 50 Bilder pro Sekunde fällt
 - Reifenspuren, Rauch, Funken, Gischt und Konfetti liegen in drei gemeinsamen Netzen und kosten kaum Leistung
 - Der Spielstand (freigeschaltete Strecken, Bestzeiten) wird im Browser gespeichert
 
