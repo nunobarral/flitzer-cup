@@ -17,4 +17,4 @@ Alle Aufnahmen stehen unter [CC0 1.0](https://creativecommons.org/publicdomain/z
 | scream | Sound Effects Pack von OwlishMedia | [OpenGameArt](https://opengameart.org/content/sound-effects-pack) |
 | moo | Baby Animals Sounds Pack von Technopeasant | [OpenGameArt](https://opengameart.org/content/baby-animals-sounds-pack) |
 
-Motoren, Reifenrollen, Wind, Sirenen, Glocken, Fanfaren, Applaus und alle Musikstücke werden im Spiel selbst berechnet.
+Motoren, Reifenrollen, Wind, Sirenen, Glocken und Applaus werden im Spiel selbst berechnet. Die Instrumente der Musik stehen in `MUSIK.md`.

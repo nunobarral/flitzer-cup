@@ -89,7 +89,8 @@ Eigene Strecken durch berühmte Städte. Jede Stadt hat ihre Bauwerke, Häuser, 
 - Das Spiel steckt in `index.html` (HTML, CSS und JavaScript); die 3D-Menschen, der Palast und die Aufnahmen liegen gepackt in `assets/`
 - 3D-Grafik mit [three.js](https://threejs.org/) r128 (wird von cdnjs geladen)
 - Grafik: Schatten, lineares Licht mit Filmkurve, Himmel mit Wolken, Spiegelungen, Leuchteffekt und Umgebungsschatten; einstellbar (Auto, Hoch, Mittel, Einfach) unter Einstellungen → Grafik
-- Musik, Motoren und die meisten Geräusche werden live im Browser erzeugt (Web Audio), alle Melodien sind eigene Kompositionen; dazu kommen 46 kurze freie Aufnahmen (Reifen, Blech, Glas, Wasser, Publikum, Tiere) in `assets/sfx.bin.gz`
+- Alle Lieder sind eigene Kompositionen. Das Spiel spielt sie live mit echten Aufnahmen von über 30 Instrumenten und drei Schlagzeugen (`assets/musik.bin.gz`): jede Note mit kleinen Unterschieden in Zeit, Stärke und Stimmung, dazu Übergänge am Schlagzeug, Raumklang und eine gemessene Abmischung je Lied
+- Motoren und die meisten Geräusche werden im Browser berechnet (Web Audio); dazu kommen 46 kurze freie Aufnahmen (Reifen, Blech, Glas, Wasser, Publikum, Tiere) in `assets/sfx.bin.gz`
 - Jede Fahrzeugart hat ihren eigenen Motor mit Gängen und Last, Gegner und Polizei hört man von links und rechts, die Musik wird in der letzten Runde und bei der Verfolgung dichter
 - Lautstärke für Musik und Effekte einzeln einstellbar (Optionen und Pause)
 - Reifenspuren, Rauch, Funken, Gischt und Konfetti liegen in drei gemeinsamen Netzen und kosten kaum Leistung
@@ -309,5 +310,6 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 
 - Menschen und Bewegungen: [Quaternius](https://quaternius.com) (CC0)
 - Aufnahmen für Geräusche (alle CC0), einzeln aufgeführt in `assets/SOUNDS.md`
+- Aufnahmen der Instrumente (CC0, gemeinfrei, ein Teil MIT), einzeln aufgeführt mit Lizenztext in `assets/MUSIK.md`
 - [three.js](https://threejs.org/) r128 (MIT), [fflate](https://github.com/101arrowz/fflate) (MIT), Lizenzen in `lib/`
 - Schriften Bungee und Chakra Petch (OFL), Lizenzen in `fonts/`
