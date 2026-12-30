@@ -9,8 +9,14 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation. 
 
 ## Steuerung
 
-- **Computer:** Pfeiltasten ← → (oder A/D) zum Lenken, ↓ (oder S/Leertaste) zum Bremsen – Gas gibt das Auto von selbst
-- **Tablet/Handy:** die Tasten unten links und rechts auf dem Bildschirm
+Das Spiel erkennt das Gerät und zeigt nur, was dort geht. Gas gibt das Fahrzeug immer von selbst.
+
+- **Android und iPhone:** Lenken mit Knöpfen (der Finger darf von einem Pfeil zum anderen rutschen), durch Wischen oder durch Kippen. Dazu: weiche, normale oder direkte Lenkung, Größe der Knöpfe, Bremse rechts oder links
+- **Android:** Vibration bei Stößen und Landungen; beim Kippen geht das Spiel ins Vollbild, damit sich das Bild nicht mitdreht
+- **iPhone:** Ton auch bei Stummschaltung (abschaltbar); Kippen fragt einmal um Erlaubnis
+- **Computer:** Pfeiltasten ← → (oder A/D) zum Lenken, ↓ (oder S/Leertaste) zum Bremsen
+- **Gamepad:** linker Stick lenkt, B, X oder linke Schultertaste bremst, Start hält an; auch das Menü lässt sich damit bedienen
+- **Fahrhilfe „Viel“:** lenkt für Kinder mit, sobald das Fahrzeug von der Strecke zu kommen droht
 
 ## Spielarten
 
