@@ -2,7 +2,7 @@
 
 <img src="icons/logo.png" alt="Vroomverse" width="520">
 
-Ein 3D-Rennspiel für den Browser – mit 51 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 60 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation. Bis Dezember 2026 hieß das Spiel „Flitzer-Cup“.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -56,8 +56,21 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation. 
 | | | 49 | Geheimnis der Pyramide (Fallen, Schatzkammer, Steinkugel, Mumien, verborgener Fluss, Sandsturm) |
 | | | 50 | Der Insekten-Garten (Regentropfen, Ameisenhügel, Bienenstock, Blumenwiese, Froschteich, Gemüsebeet) |
 | | | 51 | Feuerwehr-Großeinsatz (Rettungsgasse, Drehleiter, brennende Lagerhalle, Löschflugzeug, Waldbrand) |
+| | | 52 | Paris (Eiffelturm, Triumphbogen, Boot auf der Seine, Glaspyramide, Montmartre) |
+| | | 53 | Rom (durch das Kolosseum, Petersplatz, Engelsbrücke, Spanische Treppe, Trevi-Brunnen) |
+| | | 54 | New York (Times Square, Boot um die Freiheitsstatue, Brooklyn Bridge, U-Bahn, Central Park) |
+| | | 55 | Tokio (Shibuya bei Nacht, Stadtautobahn, Tokyo Tower, Schnellzug, Kirschblüten) |
+| | | 56 | Rio de Janeiro (Karneval, Copacabana, Seilbahn auf den Zuckerhut, Cristo, bunte Häuser am Hang) |
+| | | 57 | San Francisco (Golden Gate, steile Straßen mit Sprüngen, Cable Car, Boot um Alcatraz) |
+| | | 58 | Istanbul (Großer Basar, Hagia Sophia, Galata-Turm, Boot auf dem Bosporus) |
+| | | 59 | Barcelona (Sagrada Família, Park Güell, Ramblas, Hafen und Strand) |
+| | | 60 | Kairo (Pyramiden, Sphinx, Basar, Boot auf dem Nil) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
+
+## Weltstädte
+
+Eigene Strecken durch berühmte Städte. Jede Stadt hat ihre Bauwerke, Häuser, Bäume, Fahrzeuge, ihre Musik und etwas zum Sammeln. Fahre durch die goldenen Kamera-Rahmen, dann landet die Sehenswürdigkeit in deinem Reisealbum.
 
 ## Technik
 
