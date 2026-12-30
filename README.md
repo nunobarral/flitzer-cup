@@ -2,7 +2,7 @@
 
 <img src="icons/logo.png" alt="Vroomverse" width="520">
 
-Ein 3D-Rennspiel für den Browser – mit 63 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 66 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation. Bis Dezember 2026 hieß das Spiel „Flitzer-Cup“.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -68,6 +68,9 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation. 
 | | | 61 | Sydney (Opernhaus, Harbour Bridge, Bondi Beach, Boot im Hafen) |
 | | | 62 | Dubai (Burj Khalifa, Palmeninsel, Dünen in der Wüste) |
 | | | 63 | Amsterdam (Grachten, Zugbrücken, Windmühlen, Tulpenfelder) |
+| | | 64 | Athen (Akropolis, Plaka, Stadion, Hafen) |
+| | | 65 | Peking (Verbotene Stadt, Himmelstempel, Große Mauer) |
+| | | 66 | Moskau (Roter Platz, Basilius-Kathedrale, Metro, Schnee) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
