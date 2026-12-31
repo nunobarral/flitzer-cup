@@ -24,7 +24,7 @@ Das Spiel erkennt das Gerät und zeigt nur, was dort geht. Gas gibt das Fahrzeug
 - **Freies Fahren** allein, mit Rundenzeiten
 - Auf der **Autoscooter-Kirmes**: Punktejagd (3 Minuten) oder endlos rammen
 - In **Die große Flucht**: als Dieb vor der Polizei fliehen – „Flucht“ (das Versteck erreichen, 3 Versuche), „Endlos“ (so weit wie möglich) oder „Freie Stadt“ (ohne feste Route überall hinfahren, mit Yacht, Aufzügen und Hubschrauber 43 Beutesäcke sammeln – mit oder ohne Polizei; wer dreimal geschnappt wird, ist verhaftet). Die Stadt hat Läden, Ampeln, Fußgänger, Verkehr und Wahrzeichen wie Riesenrad, Fernsehturm, Stadion, Kirche, Tankstelle und Brunnenplatz.
-- In der Freien Stadt gibt es außerdem Geld: Banküberfall (+5.000 €, löst Alarm aus), eine Garage (umlackieren, reparieren, tunen), Paket-Aufträge auf Zeit, Stunt-Rampen, Turbo-Felder und Herzen für neue Versuche.
+- In der Freien Stadt gibt es außerdem Geld: Bankraub (zu Fuß hinein, siehe unten), eine Garage (umlackieren, reparieren, tunen), Paket-Aufträge auf Zeit, Stunt-Rampen, Turbo-Felder und Herzen für neue Versuche.
 
 ## Die Strecken
 
@@ -85,6 +85,22 @@ Das Spiel erkennt das Gerät und zeigt nur, was dort geht. Gas gibt das Fahrzeug
 | | | 72 | Wikinger-Fjord (Drachenschiff, Seeschlange, Trollstraße, Nordlicht, Eistunnel und eine Riesenschanze) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
+
+## Die Freie Stadt wächst
+
+Rund um die alte Stadt liegen jetzt Berge, ein Flughafen, ein Freizeitpark und das Meer. Geld, Wohnung, Autos, Kleidung, Schätze und Bestzeiten bleiben gespeichert.
+
+- **Tag, Nacht und Wetter**: Eine Stunde in der Stadt dauert 40 Sekunden. Sonnenaufgang, helle Fenster und Scheinwerfer bei Nacht, Regen mit Pfützen, in denen sich die Häuser spiegeln, Gewitter und Feuerwerk um 22 Uhr und um Mitternacht
+- **Belebte Straßen**: Menschen und Verkehr sind immer dort, wo du bist. Sie grüßen, springen zur Seite, führen Hunde aus und spannen bei Regen Schirme auf
+- **Jedes Auto fahren**: zu Fuß an ein geparktes oder wartendes Auto gehen und einsteigen. Mit Taxi, Linienbus und Feuerwehr gibt es eigene Aufträge
+- **Bankraub**: zu Fuß in die Schalterhalle, an den Wachen vorbei, durch die Laser, den Tresor in drei Schritten knacken und das Gold zum Hehler bringen. Ohne Alarm ist es mehr wert
+- **Eigentum**: Wohnung (15.000 €), Penthouse mit Dachterrasse (60.000 €) und eine Autohalle mit 16 Wagen in der Garage. Im Bett schläfst du bis zum Morgen
+- **Bergviertel**: Passstraße mit Kehren, Gipfeltunnel und Aussichtspunkt. Ab 20 Uhr starten Bergrennen, Stadtrennen und Seerunde gegen drei Gegner
+- **Wunderpark**: Achterbahn mit Looping, Autoscooter, Geisterbahn, Karussell und Freifallturm zum Mitfahren
+- **Flughafen**: Sportflugzeug mit Rundflug durch 14 Ringe, Landung auf der Bahn und Fallschirmsprung auf einen Zielkreis
+- **U-Bahn**: fünf Stationen mit Bahnsteig, einfahrendem Zug und Fahrt durch den Tunnel; ÜBERSPRINGEN bringt dich sofort ans Ziel
+
+Auf der großen Karte sind alle Orte nach Gruppen geordnet. Dort steht auch „Von vorn anfangen“.
 
 ## Sechs Traumstrecken
 
