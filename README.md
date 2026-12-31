@@ -2,7 +2,7 @@
 
 <img src="icons/logo.png" alt="Vroomverse" width="520">
 
-Ein 3D-Rennspiel für den Browser – mit 66 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
+Ein 3D-Rennspiel für den Browser – mit 72 Strecken vom Holztisch bis zur großen Flucht vor der Polizei.
 Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation. Bis Dezember 2026 hieß das Spiel „Flitzer-Cup“.
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
@@ -77,8 +77,18 @@ Das Spiel erkennt das Gerät und zeigt nur, was dort geht. Gas gibt das Fahrzeug
 | | | 64 | Athen (Akropolis, Plaka, Stadion, Hafen) |
 | | | 65 | Peking (Verbotene Stadt, Himmelstempel, Große Mauer) |
 | | | 66 | Moskau (Roter Platz, Basilius-Kathedrale, Metro, Schnee) |
+| | | 67 | Madeira (Korbschlitten, Straßentunnel, Seilbahn, Klippen und die Landebahn auf Stelzen) |
+| | | 68 | Das große Konzert (Riesenklavier zum Spielen, Trommel-Sprünge, Gitarre, durch die Tuba, Xylophon, Schallplatte) |
+| | | 69 | Himmelstor (99 Kurven, Felsentor, gläserner Steg und Gleitanzug zwischen Felsnadeln) |
+| | | 70 | Der Spiegelsee (Salzwüste, Zugfriedhof, Kakteeninsel und Strandsegeln auf einem echten Spiegel unter den Sternen) |
+| | | 71 | Nachts im Einkaufszentrum (Parkdeck, große Halle, Rolltreppe, Spielzeugladen, Supermarkt, Eisbahn und Lager) |
+| | | 72 | Wikinger-Fjord (Drachenschiff, Seeschlange, Trollstraße, Nordlicht, Eistunnel und eine Riesenschanze) |
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
+
+## Sechs Traumstrecken
+
+Madeira, Das große Konzert, Himmelstor, Der Spiegelsee, Nachts im Einkaufszentrum und Wikinger-Fjord: Strecken mit eigener Physik (Rutschen im Korb, glattes Eis, Schweben, Gleiten), eigenen Fahrzeugen und eigener Musik. Auf dem Spiegelsee, der Eisbahn und in der großen Halle spiegelt der Boden wirklich die ganze Umgebung.
 
 ## Weltstädte
 
