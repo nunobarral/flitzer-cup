@@ -86,6 +86,23 @@ Das Spiel erkennt das Gerät und zeigt nur, was dort geht. Gas gibt das Fahrzeug
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
+## Zehn neue Abenteuer in der Freien Stadt
+
+Vor der Stadt liegt jetzt ein Südufer mit Hafen, dahinter das offene Meer mit drei Inseln. Dazu kommen Berge mit Skipiste, neue Berufe und eine Geschichte in zwölf Kapiteln.
+
+- **Geschichte**: zwölf Kapitel mit fünf Figuren. Start über das Handy, App „Geschichte“. Ein gelber Pfeil zeigt den Weg, Pause ist jederzeit möglich
+- **Polizeidienst**: Streifenwagen an der Wache am Südufer nehmen. Fluchtwagen verfolgen und mit einer Straßensperre bremsen, Taschendiebe zu Fuß fangen, Raser blitzen. Fünf Dienstgrade
+- **Rettungsdienst**: mit dem Krankenwagen Verletzte in die Klinik bringen oder mit dem Hubschrauber und der Winde aus Bergen, Meer und von den Inseln holen
+- **Inseln**: Vulkan mit Lava und Kraterweg, Leuchtturm mit Aussicht, Pirateninsel mit Schatzkarte. Hin geht es mit der Fähre, mit Booten aus dem Südhafen, dem U-Boot, dem Flugzeug oder dem Hubschrauber
+- **Winter**: Im Dezember, Januar und Februar liegt Schnee, sonst schaltest du ihn im Handy ein. Seilbahn zum Gipfel, Piste für Ski und Snowboard mit elf Toren, Weihnachtsmarkt mit zwölf Ständen
+- **Skatepark und Dachlauf**: Tricks mit Skateboard und BMX in 90 Sekunden, dazu ein Lauf über zwölf Dächer mit Trampolinen und Seilrutschen
+- **Eigene Geschäfte**: sechs Betriebe kaufen und in drei Stufen ausbauen. Jeden Morgen um 7 Uhr kommt Geld. Pizza ausfahren geht auch ohne eigene Pizzeria
+- **Handy** (Taste H): Nachrichten, Taxi, Kamera mit Selfie und Filtern, Album, Radio, Wetter und Jahreszeit, Rekorde
+- **Hund**: vier Hunde warten im Tierheim. Er läuft mit, fährt mit, holt Stöckchen und erschnüffelt zwanzig Verstecke
+- **Tuning-Werkstatt**: Lack, Felgen, Spoiler, Neonlicht, Streifen, Dachschmuck und ein Kennzeichen mit eigenem Text, für jeden eigenen Wagen getrennt
+
+Die große Karte hat vier Ausschnitte: Stadt, Berge, Inseln und Alles. Fotos bleiben nur auf dem eigenen Gerät.
+
 ## Die Freie Stadt wächst
 
 Rund um die alte Stadt liegen jetzt Berge, ein Flughafen, ein Freizeitpark und das Meer. Geld, Wohnung, Autos, Kleidung, Schätze und Bestzeiten bleiben gespeichert.
