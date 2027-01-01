@@ -7,6 +7,16 @@ Es läuft direkt im Browser, am Computer, Tablet oder Handy, ohne Installation. 
 
 **Spielen:** `index.html` im Browser öffnen – oder über GitHub Pages (siehe unten).
 
+## Deutsch und Englisch
+
+Das Spiel gibt es auf Deutsch und Englisch: Menüs, Hinweise, Schilder, Beschreibungen, Geschichte und die Ansagen des Beifahrers. Beim ersten Besuch richtet es sich nach der Sprache des Geräts. Umschalten geht jederzeit mit dem Knopf **EN/DE** oben im Menü oder unter Optionen; Geld, Bestzeiten und Fortschritt bleiben erhalten. Direkter Link: `?lang=en` oder `?lang=de`.
+
+**In English:** Vroomverse is a 3D racing game for the browser with 72 tracks, a free-roam city with a story in twelve chapters, an air race, rally, stock cars, monster trucks and 21 famous cities. It starts in the language of your device. Tap **EN/DE** at the top of the menu to switch; your progress is kept. Runs on computers, tablets and phones without installation.
+
+## Die Freie Stadt auswählen
+
+Die Freie Stadt hat einen eigenen Platz: als großer Knopf oben auf der Startseite und als „Stadt“ in der Leiste. Dort stehen Geld, Kapitel und Uhrzeit, und du stellst das **Wetter** ein: wechselhaft, sonnig, bewölkt, Nebel, Regen, Gewitter oder Schnee, dazu Tageszeit, Jahreszeit und ob die Uhr läuft. Im Hintergrund ist sofort zu sehen, wie die Stadt dann aussieht. Im Spiel geht das über „Pause“ oder das Handy.
+
 ## Steuerung
 
 Das Spiel erkennt das Gerät und zeigt nur, was dort geht. Gas gibt das Fahrzeug immer von selbst.
