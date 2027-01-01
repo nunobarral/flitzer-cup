@@ -96,6 +96,16 @@ Das Spiel erkennt das Gerät und zeigt nur, was dort geht. Gas gibt das Fahrzeug
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
+## Kleine Verbesserungen in der Freien Stadt
+
+- Im Kino schauen alle Zuschauer zur Leinwand, das Foyer hat Türen, der Lichtstrahl ist weicher
+- Gäste sitzen an den Cafétischen und auf den Bänken; bei Regen, Schnee und nachts bleiben sie weg
+- Wer stehen bleibt, steht mit beiden Füßen am Boden; die Hunde der Fußgänger haben ein neues Modell
+- Klinik, Polizei, Tierheim, Pizzeria, Eisdiele und Hafenbüro haben richtige Fenster, die nachts leuchten
+- Am Südufer: Asphalt, Zebrastreifen, Parkbuchten, gepflasterte Wege mit Blumen, Laternen stehen nicht mehr vor den Türen
+- Bänke und bewegtes Wasser am Brunnen, neues Kassenhäuschen am Riesenrad, gerahmte Fenster an der Bank, Bäume mit Laub in den Parks
+- Schilder sind von beiden Seiten lesbar und verdecken die Ladennamen nicht mehr; Lichtkegel liegen unter ihren Laternen
+
 ## Zehn neue Abenteuer in der Freien Stadt
 
 Vor der Stadt liegt jetzt ein Südufer mit Hafen, dahinter das offene Meer mit drei Inseln. Dazu kommen Berge mit Skipiste, neue Berufe und eine Geschichte in zwölf Kapiteln.
