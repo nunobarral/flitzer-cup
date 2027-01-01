@@ -343,6 +343,9 @@ Die Strecke ist neu gebaut: fast vier Kilometer freies Fliegen mit zwölf eigene
 - **Strecke**: Start vom Flugplatz Wolkenfeld, Slalom über dem See, rote Schlucht mit Viadukt und kleinem roten Zug, Kristallhöhle hinter dem Wasserfall, Gletscher und Schneegipfel, Wolkenmeer mit Ballons und Luftschiff, Gewitter mit Blitzen, Windpark mit Burg – und zum Schluss mitten durch den Hangar
 - **Steuerung am Handy**: lenken wie immer, ▲ und ▼ für die Höhe, TRICK für die Rolle, TRICK mit ▲ für den Looping
 - **Steuerung am Computer**: Pfeil hoch und runter für die Höhe, Leertaste für die Rolle, mit Pfeil hoch für den Looping; Gamepad geht auch
+- **Wegweiser**: Grüne Pfeile fließen am Himmel voraus, vier Pfeile markieren das nächste Tor mit Entfernung, Schilder an Ballons zeigen jede Kurve an. Liegt das Tor außerhalb des Bildes, zeigt ein Pfeil am Rand dorthin; ▲ oder ▼ leuchtet, wenn die Höhe nicht passt
+- **Fahrhilfe**: „Viel“ fliegt fast von selbst an den Pfeilen entlang, „Normal“ hilft ein wenig, „Aus“ nimmt Pfeile und Hilfe weg
+- **Landschaft**: Felder mit Hecken, zwei Dörfer mit Kirche und Höfen, Straßen mit Autos, Zeltplatz und Stege am See, Felssimse, Hängebrücke und Kanus in der Schlucht, Skihang, Gipfel über den Wolken, Gänse und Adler
 - **Flugshow**: Tore, Sterne und Kunststücke geben Punkte und Turbo. Jede Runde hat Tore, an denen ein Trick verlangt wird
 - **Flugzeuge**: Kunstflieger, Düsenjet, Doppeldecker, Tonnen-Renner, Dreidecker, Deltajet, Doppelrumpf-Renner, Flugboot, Pylon-Renner, Buschflieger, Nurflügler und Flugapparat von 1909. Ruder bewegen sich, Fahrwerke klappen ein, jeder Motor klingt anders
 - Ältere Bestzeiten auf dieser Strecke zählen nicht mehr, weil die Strecke eine andere ist
