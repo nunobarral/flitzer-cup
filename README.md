@@ -336,6 +336,17 @@ Die Seite https://nunobarral.github.io/flitzer-cup/ ist eine installierbare Web-
 - Nektar sammeln: Ist die Anzeige voll, gibt es den Nektar-Turbo
 - Eigene Fahrzeuge (Hirschkäfer, Marienkäfer, Ameise, Grashüpfer) und Flieger (Biene, Hummel, Schmetterling, Libelle), eigene Musik
 
+## Luftrennen
+
+Die Strecke ist neu gebaut: fast vier Kilometer freies Fliegen mit zwölf eigenen Flugzeugen.
+
+- **Strecke**: Start vom Flugplatz Wolkenfeld, Slalom über dem See, rote Schlucht mit Viadukt und kleinem roten Zug, Kristallhöhle hinter dem Wasserfall, Gletscher und Schneegipfel, Wolkenmeer mit Ballons und Luftschiff, Gewitter mit Blitzen, Windpark mit Burg – und zum Schluss mitten durch den Hangar
+- **Steuerung am Handy**: lenken wie immer, ▲ und ▼ für die Höhe, TRICK für die Rolle, TRICK mit ▲ für den Looping
+- **Steuerung am Computer**: Pfeil hoch und runter für die Höhe, Leertaste für die Rolle, mit Pfeil hoch für den Looping; Gamepad geht auch
+- **Flugshow**: Tore, Sterne und Kunststücke geben Punkte und Turbo. Jede Runde hat Tore, an denen ein Trick verlangt wird
+- **Flugzeuge**: Kunstflieger, Düsenjet, Doppeldecker, Tonnen-Renner, Dreidecker, Deltajet, Doppelrumpf-Renner, Flugboot, Pylon-Renner, Buschflieger, Nurflügler und Flugapparat von 1909. Ruder bewegen sich, Fahrwerke klappen ein, jeder Motor klingt anders
+- Ältere Bestzeiten auf dieser Strecke zählen nicht mehr, weil die Strecke eine andere ist
+
 ## Feuerwehr-Großeinsatz
 
 - Mit Blaulicht und Martinshorn von der Feuerwache los: Die Autos bilden eine Rettungsgasse, der Wasserwerfer zielt von allein auf das nächste Feuer; an blauen Hydranten-Feldern wird der Tank wieder voll
