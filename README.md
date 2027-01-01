@@ -104,6 +104,11 @@ Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in e
 - **Aquarium „Meereswelt“**: eigenes Gebäude am Südufer mit Glastunnel durch das große Becken, Quallensäulen, Ottern und Rochen zum Streicheln. In der Tauchschule suchst du zwölf Perlen zwischen den Haien
 - **Rathaus**: große Halle, Bürgermeisterin, Bürgeramt (Strafen bezahlen) und ein Uhrturm mit Aussicht. Fünf Stadtprojekte verändern den Platz: Lichterbrunnen, Blumen, Glockenspiel, Abendfeuerwerk und ein goldenes Denkmal
 - **Flüge**: Wingsuit vom Gipfel durch 14 Ringe, Gleitschirm mit Aufwind, dazu Absprünge von Hochhäusern, vom Fernsehturm und vom Rathausturm. Mit dem Heißluftballon geht es über die Stadt, in jeder Höhe weht der Wind in eine andere Richtung
+- **Spedition**: Sattelzug mit Auflieger, der in den Kurven ausschwenkt. Drei Aufträge zur Wahl, heile Ladung bringt Trinkgeld, fünf Dienstgrade
+- **Abschleppdienst**: Pannenwagen suchen, aufladen und zur Werkstatt bringen
+- **Vroomi**: Fahrdienst mit dem eigenen Auto über die Handy-App. Fahrgäste annehmen oder ablehnen, Sterne sammeln, Trinkgeld, Stoßzeiten, bessere Autos bringen mehr Geld
+- **Einkaufszentrum „Kaleido“**: Lichthof mit Rolltreppen, zehn Läden auf zwei Etagen, drei Imbisse und ein Greifautomat zum Spielen. Laufschuhe und Beute-Radar helfen in der ganzen Stadt
+- **Penthouse ausbauen**: zehn Stücke vom Kamin über Heimkino, Whirlpool und DJ-Pult bis zum eigenen Hubschrauberplatz
 
 ## Kleine Verbesserungen in der Freien Stadt
 
