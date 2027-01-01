@@ -101,6 +101,9 @@ Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in e
 - **Eisenbahn**: eine Ringbahn auf Bögen rund um die Stadt mit fünf Bahnhöfen (Hauptbahnhof, Zoo, Wunderpark, Bergbahnhof, Flughafen). Zwei Züge fahren nach Plan, der moderne Stadtexpress und ein Dampfzug. Du fährst am Fenster mit oder bist selbst **Lokführer**: pünktlich bremsen und genau am Bahnsteig halten bringt Geld
 - **Zoo**: neun Gehege mit Löwen, Pinguinen, Krokodilen, Pandas, Eisbären, Affen, Kängurus, Flamingos und einem Streichelzoo, dazu eine Voliere. Tiere füttern und streicheln, fünf ausgebüxte Pinguine einfangen
 - **Safari**: im Geländewagen durch die Savanne, sechs Tierarten fotografieren
+- **Aquarium „Meereswelt“**: eigenes Gebäude am Südufer mit Glastunnel durch das große Becken, Quallensäulen, Ottern und Rochen zum Streicheln. In der Tauchschule suchst du zwölf Perlen zwischen den Haien
+- **Rathaus**: große Halle, Bürgermeisterin, Bürgeramt (Strafen bezahlen) und ein Uhrturm mit Aussicht. Fünf Stadtprojekte verändern den Platz: Lichterbrunnen, Blumen, Glockenspiel, Abendfeuerwerk und ein goldenes Denkmal
+- **Flüge**: Wingsuit vom Gipfel durch 14 Ringe, Gleitschirm mit Aufwind, dazu Absprünge von Hochhäusern, vom Fernsehturm und vom Rathausturm. Mit dem Heißluftballon geht es über die Stadt, in jeder Höhe weht der Wind in eine andere Richtung
 
 ## Kleine Verbesserungen in der Freien Stadt
 
