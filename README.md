@@ -113,7 +113,7 @@ Vor der Stadt liegt jetzt ein Südufer mit Hafen, dahinter das offene Meer mit d
 - **Geschichte**: zwölf Kapitel mit fünf Figuren. Start über das Handy, App „Geschichte“. Ein gelber Pfeil zeigt den Weg, Pause ist jederzeit möglich
 - **Polizeidienst**: Streifenwagen an der Wache am Südufer nehmen. Fluchtwagen verfolgen und mit einer Straßensperre bremsen, Taschendiebe zu Fuß fangen, Raser blitzen. Fünf Dienstgrade
 - **Rettungsdienst**: mit dem Krankenwagen Verletzte in die Klinik bringen oder mit dem Hubschrauber und der Winde aus Bergen, Meer und von den Inseln holen
-- **Inseln**: Vulkan mit Lava und Kraterweg, Leuchtturm mit Aussicht, Pirateninsel mit Schatzkarte. Hin geht es mit der Fähre, mit Booten aus dem Südhafen, dem U-Boot, dem Flugzeug oder dem Hubschrauber
+- **Inseln**: Vulkan mit Lava und Kraterweg, Leuchtturm mit Aussicht, Pirateninsel mit Festung, Hüttendorf und Schatzkarte. Hin geht es mit der Fähre, mit Booten aus dem Südhafen, dem U-Boot, dem Flugzeug oder dem Hubschrauber
 - **Winter**: Im Dezember, Januar und Februar liegt Schnee, sonst schaltest du ihn im Handy ein. Seilbahn zum Gipfel, Piste für Ski und Snowboard mit elf Toren, Weihnachtsmarkt mit zwölf Ständen
 - **Skatepark und Dachlauf**: Tricks mit Skateboard und BMX in 90 Sekunden, dazu ein Lauf über zwölf Dächer mit Trampolinen und Seilrutschen
 - **Eigene Geschäfte**: sechs Betriebe kaufen und in drei Stufen ausbauen. Jeden Morgen um 7 Uhr kommt Geld. Pizza ausfahren geht auch ohne eigene Pizzeria
@@ -132,9 +132,9 @@ Rund um die alte Stadt liegen jetzt Berge, ein Flughafen, ein Freizeitpark und d
 - **Jedes Auto fahren**: zu Fuß an ein geparktes oder wartendes Auto gehen und einsteigen. Mit Taxi, Linienbus und Feuerwehr gibt es eigene Aufträge
 - **Bankraub**: zu Fuß in die Schalterhalle, an den Wachen vorbei, durch die Laser, den Tresor in drei Schritten knacken und das Gold zum Hehler bringen. Ohne Alarm ist es mehr wert
 - **Eigentum**: Wohnung (15.000 €), Penthouse mit Dachterrasse (60.000 €) und eine Autohalle mit 16 Wagen in der Garage. Im Bett schläfst du bis zum Morgen
-- **Bergviertel**: Passstraße mit Kehren, Gipfeltunnel und Aussichtspunkt. Ab 20 Uhr starten Bergrennen, Stadtrennen und Seerunde gegen drei Gegner
-- **Wunderpark**: Achterbahn mit Looping, Autoscooter, Geisterbahn, Karussell und Freifallturm zum Mitfahren
-- **Flughafen**: Sportflugzeug mit Rundflug durch 14 Ringe, Landung auf der Bahn und Fallschirmsprung auf einen Zielkreis
+- **Bergviertel**: Passstraße mit Kehren, Gipfeltunnel und Aussichtspunkt, Bergdorf mit Kirche, Bauernhof, Campingplatz und See. Ab 20 Uhr starten Bergrennen, Stadtrennen und Seerunde gegen drei Gegner
+- **Wunderpark**: sieben Fahrgeschäfte zum Mitfahren (Achterbahn mit Looping, Autoscooter, Geisterbahn, Karussell, Freifallturm, Kettenkarussell, Schiffschaukel), dazu Märchenschloss, Heckenirrgarten mit Belohnung, See mit Segelschiff, Parade und Goldmine
+- **Flughafen**: Vorfeld mit Fluggastbrücken, Gepäckzügen und Tankwagen, Feuerwache, Frachthof, Parkplätze. Sportflugzeug mit Rundflug durch 14 Ringe, Landung auf der Bahn und Fallschirmsprung auf einen Zielkreis
 - **U-Bahn**: fünf Stationen mit Bahnsteig, einfahrendem Zug und Fahrt durch den Tunnel; ÜBERSPRINGEN bringt dich sofort ans Ziel
 
 Auf der großen Karte sind alle Orte nach Gruppen geordnet. Dort steht auch „Von vorn anfangen“.
