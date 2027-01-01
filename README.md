@@ -96,6 +96,12 @@ Das Spiel erkennt das Gerät und zeigt nur, was dort geht. Gas gibt das Fahrzeug
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
+## Eisenbahn, Zoo und mehr in der Freien Stadt
+
+- **Eisenbahn**: eine Ringbahn auf Bögen rund um die Stadt mit fünf Bahnhöfen (Hauptbahnhof, Zoo, Wunderpark, Bergbahnhof, Flughafen). Zwei Züge fahren nach Plan, der moderne Stadtexpress und ein Dampfzug. Du fährst am Fenster mit oder bist selbst **Lokführer**: pünktlich bremsen und genau am Bahnsteig halten bringt Geld
+- **Zoo**: neun Gehege mit Löwen, Pinguinen, Krokodilen, Pandas, Eisbären, Affen, Kängurus, Flamingos und einem Streichelzoo, dazu eine Voliere. Tiere füttern und streicheln, fünf ausgebüxte Pinguine einfangen
+- **Safari**: im Geländewagen durch die Savanne, sechs Tierarten fotografieren
+
 ## Kleine Verbesserungen in der Freien Stadt
 
 - Im Kino schauen alle Zuschauer zur Leinwand, das Foyer hat Türen, der Lichtstrahl ist weicher
