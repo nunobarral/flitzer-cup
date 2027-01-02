@@ -96,51 +96,14 @@ Das Spiel erkennt das Gerät und zeigt nur, was dort geht. Gas gibt das Fahrzeug
 
 Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in ein Boot, ein U-Boot, ein Flugzeug oder einen Drachen.
 
-## Eisenbahn, Zoo und mehr in der Freien Stadt
+## Freie Stadt: neue Hochhäuser
 
-- **Eisenbahn**: eine Ringbahn auf Bögen rund um die Stadt mit fünf Bahnhöfen (Hauptbahnhof, Zoo, Wunderpark, Bergbahnhof, Flughafen). Zwei Züge fahren nach Plan, der moderne Stadtexpress und ein Dampfzug. Du fährst am Fenster mit oder bist selbst **Lokführer**: pünktlich bremsen und genau am Bahnsteig halten bringt Geld
-- **Zoo**: neun Gehege mit Löwen, Pinguinen, Krokodilen, Pandas, Eisbären, Affen, Kängurus, Flamingos und einem Streichelzoo, dazu eine Voliere. Tiere füttern und streicheln, fünf ausgebüxte Pinguine einfangen
-- **Safari**: im Geländewagen durch die Savanne, sechs Tierarten fotografieren
-- **Aquarium „Meereswelt“**: eigenes Gebäude am Südufer mit Glastunnel durch das große Becken, Quallensäulen, Ottern und Rochen zum Streicheln. In der Tauchschule suchst du zwölf Perlen zwischen den Haien
-- **Rathaus**: große Halle, Bürgermeisterin, Bürgeramt (Strafen bezahlen) und ein Uhrturm mit Aussicht. Fünf Stadtprojekte verändern den Platz: Lichterbrunnen, Blumen, Glockenspiel, Abendfeuerwerk und ein goldenes Denkmal
-- **Flüge**: Wingsuit vom Gipfel durch 14 Ringe, Gleitschirm mit Aufwind, dazu Absprünge von Hochhäusern, vom Fernsehturm und vom Rathausturm. Mit dem Heißluftballon geht es über die Stadt, in jeder Höhe weht der Wind in eine andere Richtung
-- **Spedition**: Sattelzug mit Auflieger, der in den Kurven ausschwenkt. Drei Aufträge zur Wahl, heile Ladung bringt Trinkgeld, fünf Dienstgrade
-- **Abschleppdienst**: Pannenwagen suchen, aufladen und zur Werkstatt bringen
-- **Vroomi**: Fahrdienst mit dem eigenen Auto über die Handy-App. Fahrgäste annehmen oder ablehnen, Sterne sammeln, Trinkgeld, Stoßzeiten, bessere Autos bringen mehr Geld
-- **Einkaufszentrum „Kaleido“**: Lichthof mit Rolltreppen, zehn Läden auf zwei Etagen, drei Imbisse und ein Greifautomat zum Spielen. Laufschuhe und Beute-Radar helfen in der ganzen Stadt
-- **Penthouse ausbauen**: zehn Stücke vom Kamin über Heimkino, Whirlpool und DJ-Pult bis zum eigenen Hubschrauberplatz
-- **Runde Formen in der ganzen Stadt:** Züge, U-Bahn, Lkw, Busse, Bushaltestellen, Kioske, Markisen, Straßenlaternen, Hügelvillen und rund zwei Drittel der normalen Hochhäuser haben weiche, gebogene Flächen statt Kästen. Am Flughafen stehen echte, fahrbare Autos.
-- **Automatische Grafik:** Einzelne Hänger senken die Qualität nicht mehr. Ruckelt das Bild länger, geht die Schärfe Stufe für Stufe zurück und kommt von selbst wieder, sobald es flüssig läuft. Starke Handys werden schärfer als bisher. Nach einem Absturz gilt der Spar-Modus nur, bis eine Viertelstunde ohne Abbruch gespielt ist
-
-## Hausbau in der Freien Stadt
-
-Im Süden der Stadt liegt das neue Viertel **Sonnenbucht** mit Strand, Spielplatz, Nachbarn und vier Grundstücken am Meer. Auf der Karte heißt das Ziel „Hausbau in der Sonnenbucht“. Das erste Grundstück ist geschenkt, dazu gibt die Stadt 15.000 € für das erste Haus.
-
-- **Acht Baustile:** moderne Villa, Fachwerkhaus, mediterrane Finca, Schwedenhaus, japanisches Haus, viktorianische Villa, Alpen-Chalet und Zukunftshaus
-- **Planen:** drei Größen, eine bis drei Etagen, bei flachen Dächern eine Dachterrasse, Farben für Wände und Dach. Das Haus ändert sich sofort im Bild, der Preis steht auf dem Knopf
-- **Bauen:** Kran, Gerüst und Bauarbeiter ziehen das Haus Etage für Etage hoch
-- **Rundherum:** Garten, Hecke, Garage mit eigenem Auto, Terrasse mit Grill, Pool zum Schwimmen, Trampolin, Solardach (bringt jeden Tag Geld), Lichterketten
-- **Räume:** Küche, Bad, Wohn-, Ess-, Schlaf-, Kinder-, Arbeits-, Spiel-, Musikzimmer und Fitnessraum. Wandfarbe und Boden wählen, Wände öffnen, Räume mit einem Tipp fertig einrichten lassen
-- **Einrichten:** über 50 Möbel in mehreren Farben, von oben mit dem Finger verschieben, drehen, kaufen und verkaufen
-- **Bewohnen:** kochen und grillen als kleines Spiel, schlafen, baden, umziehen, fernsehen, Klavier spielen, arbeiten, trainieren, hinsetzen und vieles mehr
-- **Fünf Sterne:** Wer alles Wichtige eingerichtet hat, gewinnt 15.000 € und eine Einweihungsparty
-- **Umbauen** geht jederzeit, die Möbel ziehen mit um. Vier Musterhäuser der Nachbarn stehen offen
-
-## Eisenbahn, Zoo und mehr in der Freien Stadt
-
-- **Eisenbahn**: eine Ringbahn auf Bögen rund um die Stadt mit fünf Bahnhöfen (Hauptbahnhof, Zoo, Wunderpark, Bergbahnhof, Flughafen). Zwei Züge fahren nach Plan, der moderne Stadtexpress und ein Dampfzug. Du fährst am Fenster mit oder bist selbst **Lokführer**: pünktlich bremsen und genau am Bahnsteig halten bringt Geld
-- **Zoo**: neun Gehege mit Löwen, Pinguinen, Krokodilen, Pandas, Eisbären, Affen, Kängurus, Flamingos und einem Streichelzoo, dazu eine Voliere. Tiere füttern und streicheln, fünf ausgebüxte Pinguine einfangen
-- **Safari**: im Geländewagen durch die Savanne, sechs Tierarten fotografieren
-- **Aquarium „Meereswelt“**: eigenes Gebäude am Südufer mit Glastunnel durch das große Becken, Quallensäulen, Ottern und Rochen zum Streicheln. In der Tauchschule suchst du zwölf Perlen zwischen den Haien
-- **Rathaus**: große Halle, Bürgermeisterin, Bürgeramt (Strafen bezahlen) und ein Uhrturm mit Aussicht. Fünf Stadtprojekte verändern den Platz: Lichterbrunnen, Blumen, Glockenspiel, Abendfeuerwerk und ein goldenes Denkmal
-- **Flüge**: Wingsuit vom Gipfel durch 14 Ringe, Gleitschirm mit Aufwind, dazu Absprünge von Hochhäusern, vom Fernsehturm und vom Rathausturm. Mit dem Heißluftballon geht es über die Stadt, in jeder Höhe weht der Wind in eine andere Richtung
-- **Spedition**: Sattelzug mit Auflieger, der in den Kurven ausschwenkt. Drei Aufträge zur Wahl, heile Ladung bringt Trinkgeld, fünf Dienstgrade
-- **Abschleppdienst**: Pannenwagen suchen, aufladen und zur Werkstatt bringen
-- **Vroomi**: Fahrdienst mit dem eigenen Auto über die Handy-App. Fahrgäste annehmen oder ablehnen, Sterne sammeln, Trinkgeld, Stoßzeiten, bessere Autos bringen mehr Geld
-- **Einkaufszentrum „Kaleido“**: Lichthof mit Rolltreppen, zehn Läden auf zwei Etagen, drei Imbisse und ein Greifautomat zum Spielen. Laufschuhe und Beute-Radar helfen in der ganzen Stadt
-- **Penthouse ausbauen**: zehn Stücke vom Kamin über Heimkino, Whirlpool und DJ-Pult bis zum eigenen Hubschrauberplatz
-- **Runde Formen in der ganzen Stadt:** Züge, U-Bahn, Lkw, Busse, Bushaltestellen, Kioske, Markisen, Straßenlaternen, Hügelvillen und rund zwei Drittel der normalen Hochhäuser haben weiche, gebogene Flächen statt Kästen. Am Flughafen stehen echte, fahrbare Autos.
-- **Automatische Grafik:** Einzelne Hänger senken die Qualität nicht mehr. Ruckelt das Bild länger, geht die Schärfe Stufe für Stufe zurück und kommt von selbst wieder, sobald es flüssig läuft. Starke Handys werden schärfer als bisher. Nach einem Absturz gilt der Spar-Modus nur, bis eine Viertelstunde ohne Abbruch gespielt ist
+- **Zehn neue Formen:** Stufenturm mit goldenen Fächern, gedrehte Blöcke mit Gärten, Waldturm, Glas-Ei im Stahlnetz, Segel, Zwillingstürme mit Brücken, Hochhaus mit Tor, Krone aus Klingen, Terrassenhaus und Häuser mit Schieferdach
+- **Fassaden:** Glas spiegelt Himmel und Nachbarhäuser, dazu neue Steine, Lamellen und Keramik. Am Tag gibt es keine schwarzen Scheiben mehr
+- **Dächer:** Rasen, Holz, Kies oder Stein statt überall Beton
+- **Nacht:** Lichtbänder und Kanten in acht Farben, beleuchtete Kronen und Hausnamen hoch oben. Fenster gehen schon in der Dämmerung an
+- **Einfache Grafik:** eigene, schärfere Fassaden für schwächere Handys
+- **Kollision:** Runde, gedrehte und schräge Türme sind jetzt bis an die Wand fest, Hubschrauber und Flugzeuge tauchen nicht mehr in die Ecken ein
 
 ## Freie Stadt: Karte aufgeräumt
 
