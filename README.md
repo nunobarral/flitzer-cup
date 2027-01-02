@@ -109,6 +109,7 @@ Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in e
 - **Vroomi**: Fahrdienst mit dem eigenen Auto über die Handy-App. Fahrgäste annehmen oder ablehnen, Sterne sammeln, Trinkgeld, Stoßzeiten, bessere Autos bringen mehr Geld
 - **Einkaufszentrum „Kaleido“**: Lichthof mit Rolltreppen, zehn Läden auf zwei Etagen, drei Imbisse und ein Greifautomat zum Spielen. Laufschuhe und Beute-Radar helfen in der ganzen Stadt
 - **Penthouse ausbauen**: zehn Stücke vom Kamin über Heimkino, Whirlpool und DJ-Pult bis zum eigenen Hubschrauberplatz
+- **Runde Formen in der ganzen Stadt:** Züge, U-Bahn, Lkw, Busse, Bushaltestellen, Kioske, Markisen, Straßenlaternen, Hügelvillen und rund zwei Drittel der normalen Hochhäuser haben weiche, gebogene Flächen statt Kästen. Am Flughafen stehen echte, fahrbare Autos.
 
 ## Kleine Verbesserungen in der Freien Stadt
 
