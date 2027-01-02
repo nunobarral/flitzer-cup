@@ -110,6 +110,7 @@ Auf vielen Strecken verwandelt sich das Fahrzeug unterwegs – zum Beispiel in e
 - **Einkaufszentrum „Kaleido“**: Lichthof mit Rolltreppen, zehn Läden auf zwei Etagen, drei Imbisse und ein Greifautomat zum Spielen. Laufschuhe und Beute-Radar helfen in der ganzen Stadt
 - **Penthouse ausbauen**: zehn Stücke vom Kamin über Heimkino, Whirlpool und DJ-Pult bis zum eigenen Hubschrauberplatz
 - **Runde Formen in der ganzen Stadt:** Züge, U-Bahn, Lkw, Busse, Bushaltestellen, Kioske, Markisen, Straßenlaternen, Hügelvillen und rund zwei Drittel der normalen Hochhäuser haben weiche, gebogene Flächen statt Kästen. Am Flughafen stehen echte, fahrbare Autos.
+- **Automatische Grafik:** Einzelne Hänger senken die Qualität nicht mehr. Ruckelt das Bild länger, geht die Schärfe Stufe für Stufe zurück und kommt von selbst wieder, sobald es flüssig läuft. Starke Handys werden schärfer als bisher. Nach einem Absturz gilt der Spar-Modus nur, bis eine Viertelstunde ohne Abbruch gespielt ist
 
 ## Kleine Verbesserungen in der Freien Stadt
 
