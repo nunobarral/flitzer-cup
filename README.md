@@ -142,6 +142,44 @@ Im Süden der Stadt liegt das neue Viertel **Sonnenbucht** mit Strand, Spielplat
 - **Runde Formen in der ganzen Stadt:** Züge, U-Bahn, Lkw, Busse, Bushaltestellen, Kioske, Markisen, Straßenlaternen, Hügelvillen und rund zwei Drittel der normalen Hochhäuser haben weiche, gebogene Flächen statt Kästen. Am Flughafen stehen echte, fahrbare Autos.
 - **Automatische Grafik:** Einzelne Hänger senken die Qualität nicht mehr. Ruckelt das Bild länger, geht die Schärfe Stufe für Stufe zurück und kommt von selbst wieder, sobald es flüssig läuft. Starke Handys werden schärfer als bisher. Nach einem Absturz gilt der Spar-Modus nur, bis eine Viertelstunde ohne Abbruch gespielt ist
 
+## Freie Stadt: Karte aufgeräumt
+
+- **Bahnstrecke verlegt:** Das Viadukt und die Bahnhöfe Zoo, Wunderpark, Bergbahnhof und Flughafen standen auf der Fahrbahn. Die Strecke läuft jetzt neben den Straßen
+- **Äußere Straßen offen:** Am Stadtrand gab es unsichtbare Wände mitten auf der Straße. Jetzt sind alle Randstraßen befahrbar, mit Verkehr und Menschen im Norden und Süden. Am Wasser stehen Geländer und Absperrungen
+- **Hecken, Kioske und Wartehäuschen sind fest:** Autos und Figuren laufen nicht mehr hindurch, die Menschen gehen außen herum
+- **U-Bahn:** Jede U-Bahn-Treppe in der Stadt führt jetzt hinunter zum Zug
+- **Stadtkarte:** Randstraßen und Zoo sind zu sehen, Symbole liegen nicht mehr unter den Knöpfen, der Weg führt durch das richtige Tor
+
+## Hausbau in der Freien Stadt
+
+Im Süden der Stadt liegt das neue Viertel **Sonnenbucht** mit Strand, Spielplatz, Nachbarn und vier Grundstücken am Meer. Auf der Karte heißt das Ziel „Hausbau in der Sonnenbucht“. Das erste Grundstück ist geschenkt, dazu gibt die Stadt 15.000 € für das erste Haus.
+
+- **Acht Baustile:** moderne Villa, Fachwerkhaus, mediterrane Finca, Schwedenhaus, japanisches Haus, viktorianische Villa, Alpen-Chalet und Zukunftshaus
+- **Planen:** drei Größen, eine bis drei Etagen, bei flachen Dächern eine Dachterrasse, Farben für Wände und Dach. Das Haus ändert sich sofort im Bild, der Preis steht auf dem Knopf
+- **Bauen:** Kran, Gerüst und Bauarbeiter ziehen das Haus Etage für Etage hoch
+- **Rundherum:** Garten, Hecke, Garage mit eigenem Auto, Terrasse mit Grill, Pool zum Schwimmen, Trampolin, Solardach (bringt jeden Tag Geld), Lichterketten
+- **Räume:** Küche, Bad, Wohn-, Ess-, Schlaf-, Kinder-, Arbeits-, Spiel-, Musikzimmer und Fitnessraum. Wandfarbe und Boden wählen, Wände öffnen, Räume mit einem Tipp fertig einrichten lassen
+- **Einrichten:** über 50 Möbel in mehreren Farben, von oben mit dem Finger verschieben, drehen, kaufen und verkaufen
+- **Bewohnen:** kochen und grillen als kleines Spiel, schlafen, baden, umziehen, fernsehen, Klavier spielen, arbeiten, trainieren, hinsetzen und vieles mehr
+- **Fünf Sterne:** Wer alles Wichtige eingerichtet hat, gewinnt 15.000 € und eine Einweihungsparty
+- **Umbauen** geht jederzeit, die Möbel ziehen mit um. Vier Musterhäuser der Nachbarn stehen offen
+
+## Eisenbahn, Zoo und mehr in der Freien Stadt
+
+- **Eisenbahn**: eine Ringbahn auf Bögen rund um die Stadt mit fünf Bahnhöfen (Hauptbahnhof, Zoo, Wunderpark, Bergbahnhof, Flughafen). Zwei Züge fahren nach Plan, der moderne Stadtexpress und ein Dampfzug. Du fährst am Fenster mit oder bist selbst **Lokführer**: pünktlich bremsen und genau am Bahnsteig halten bringt Geld
+- **Zoo**: neun Gehege mit Löwen, Pinguinen, Krokodilen, Pandas, Eisbären, Affen, Kängurus, Flamingos und einem Streichelzoo, dazu eine Voliere. Tiere füttern und streicheln, fünf ausgebüxte Pinguine einfangen
+- **Safari**: im Geländewagen durch die Savanne, sechs Tierarten fotografieren
+- **Aquarium „Meereswelt“**: eigenes Gebäude am Südufer mit Glastunnel durch das große Becken, Quallensäulen, Ottern und Rochen zum Streicheln. In der Tauchschule suchst du zwölf Perlen zwischen den Haien
+- **Rathaus**: große Halle, Bürgermeisterin, Bürgeramt (Strafen bezahlen) und ein Uhrturm mit Aussicht. Fünf Stadtprojekte verändern den Platz: Lichterbrunnen, Blumen, Glockenspiel, Abendfeuerwerk und ein goldenes Denkmal
+- **Flüge**: Wingsuit vom Gipfel durch 14 Ringe, Gleitschirm mit Aufwind, dazu Absprünge von Hochhäusern, vom Fernsehturm und vom Rathausturm. Mit dem Heißluftballon geht es über die Stadt, in jeder Höhe weht der Wind in eine andere Richtung
+- **Spedition**: Sattelzug mit Auflieger, der in den Kurven ausschwenkt. Drei Aufträge zur Wahl, heile Ladung bringt Trinkgeld, fünf Dienstgrade
+- **Abschleppdienst**: Pannenwagen suchen, aufladen und zur Werkstatt bringen
+- **Vroomi**: Fahrdienst mit dem eigenen Auto über die Handy-App. Fahrgäste annehmen oder ablehnen, Sterne sammeln, Trinkgeld, Stoßzeiten, bessere Autos bringen mehr Geld
+- **Einkaufszentrum „Kaleido“**: Lichthof mit Rolltreppen, zehn Läden auf zwei Etagen, drei Imbisse und ein Greifautomat zum Spielen. Laufschuhe und Beute-Radar helfen in der ganzen Stadt
+- **Penthouse ausbauen**: zehn Stücke vom Kamin über Heimkino, Whirlpool und DJ-Pult bis zum eigenen Hubschrauberplatz
+- **Runde Formen in der ganzen Stadt:** Züge, U-Bahn, Lkw, Busse, Bushaltestellen, Kioske, Markisen, Straßenlaternen, Hügelvillen und rund zwei Drittel der normalen Hochhäuser haben weiche, gebogene Flächen statt Kästen. Am Flughafen stehen echte, fahrbare Autos.
+- **Automatische Grafik:** Einzelne Hänger senken die Qualität nicht mehr. Ruckelt das Bild länger, geht die Schärfe Stufe für Stufe zurück und kommt von selbst wieder, sobald es flüssig läuft. Starke Handys werden schärfer als bisher. Nach einem Absturz gilt der Spar-Modus nur, bis eine Viertelstunde ohne Abbruch gespielt ist
+
 ## Kleine Verbesserungen in der Freien Stadt
 
 - Im Kino schauen alle Zuschauer zur Leinwand, das Foyer hat Türen, der Lichtstrahl ist weicher
